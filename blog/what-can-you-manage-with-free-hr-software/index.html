@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Can You Manage with Free HR Software? | factoHR</title>
+  <meta name="description" content="Free HR software lets small teams manage employee records, HR letters, documents, payslips and basic HR reporting without a full HRMS." />
+  <meta name="keywords" content="what can you manage with free HR software, free HR software features, free HR software India, employee records, HR letters, payslip generator, factoHR free plan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://freehrsoftware.in/blog/what-can-you-manage-with-free-hr-software/" />
+  <meta name="theme-color" content="#2563EB" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Can You Manage with Free HR Software?" />
+  <meta property="og:description" content="A practical guide to what free HR software can manage for small teams: records, letters, documents, payslips and basic reporting." />
+  <meta property="og:url" content="https://freehrsoftware.in/blog/what-can-you-manage-with-free-hr-software/" />
+  <meta property="og:site_name" content="Free HR Software by factoHR" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site-shell.css?v=6" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#2563EB', dark: '#1D4ED8' },
+            accent: { DEFAULT: '#14B8A6', dark: '#0F766E' },
+            heading: '#0F172A',
+            body: '#475569',
+            surface: '#F8FAFC',
+            lightblue: '#EFF6FF'
+          },
+          fontFamily: {
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Poppins', 'Inter', 'sans-serif'],
+            reading: ['Poppins', 'Inter', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 1px 2px rgba(15,23,42,.04), 0 10px 30px rgba(15,23,42,.06)',
+            float: '0 14px 36px -16px rgba(15,23,42,.22)'
+          }
+        }
+      }
+    };
+  </script>
+  <style type="text/tailwindcss">
+    @layer components {
+      .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+      .btn-primary { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-bold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30; }
+      .btn-ghost { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-bold text-heading ring-1 ring-slate-200 transition hover:-translate-y-0.5 hover:text-primary hover:ring-primary; }
+      .b-card { @apply rounded-2xl border border-slate-200 bg-white shadow-soft; }
+      .chip-icon { @apply flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-lightblue text-primary; }
+    }
+  </style>
+  <style>
+    body { font-family: 'Poppins', system-ui, sans-serif; color: #64748B; background: #fff; }
+
+    /* slim top reading bar */
+    .readbar { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 60; background: linear-gradient(90deg, #2563EB, #14B8A6); transition: width .12s ease-out; }
+
+    /* article prose */
+    .prose-blog h2 { font-family: Poppins, Inter, sans-serif; color: #0F172A; font-weight: 800; font-size: 1.6rem; line-height: 1.3; letter-spacing: -.01em; }
+    .prose-blog h3 { font-family: Poppins, Inter, sans-serif; color: #0F172A; font-weight: 700; font-size: 1.1rem; }
+    .prose-blog p { font-family: Poppins, Inter, sans-serif; color: #475569; font-size: 1.05rem; line-height: 1.85; }
+    .prose-blog p .lead-answer { color: #0F172A; font-weight: 700; }
+    .prose-blog a.inline-link { color: #2563EB; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* TOC */
+    .toc-link { display: block; border-left: 2px solid transparent; padding: .38rem 0 .38rem .85rem; font-size: .85rem; font-weight: 600; color: #64748B; line-height: 1.35; transition: color .15s, border-color .15s; }
+    .toc-link:hover { color: #2563EB; }
+    .toc-link.is-active { color: #2563EB; border-color: #2563EB; }
+
+    /* float anim */
+    @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    .floaty { animation: floaty 5.5s ease-in-out infinite; }
+    .floaty-2 { animation: floaty 6.5s ease-in-out infinite; animation-delay: -2s; }
+    .floaty-3 { animation: floaty 6s ease-in-out infinite; animation-delay: -1s; }
+    .floaty-4 { animation: floaty 7s ease-in-out infinite; animation-delay: -3s; }
+    .dotgrid { background-image: radial-gradient(#bfdbfe 1.4px, transparent 1.4px); background-size: 18px 18px; }
+
+    /* FAQ */
+    .faq details { border: 1px solid #E2E8F0; border-radius: 16px; background: #fff; transition: box-shadow .2s, border-color .2s; }
+    .faq details[open] { border-color: #bfdbfe; box-shadow: 0 14px 34px -22px rgba(37,99,235,.4); }
+    .faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.05rem 1.2rem; font-family: Poppins, Inter, sans-serif; font-weight: 700; color: #0F172A; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary .chev { transition: transform .25s ease; color: #2563EB; flex-shrink: 0; }
+    .faq details[open] summary .chev { transform: rotate(180deg); }
+    .faq .faq-a { padding: 0 1.2rem 1.15rem; color: #475569; font-family: Poppins, Inter, sans-serif; line-height: 1.75; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .floaty, .floaty-2, .floaty-3, .floaty-4 { animation: none !important; }
+    }
+  </style>
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "BreadcrumbList", "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://freehrsoftware.in/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://freehrsoftware.in/blog/"},
+        {"@type":"ListItem","position":3,"name":"What Can You Manage with Free HR Software?","item":"https://freehrsoftware.in/blog/what-can-you-manage-with-free-hr-software/"}
+      ]},
+      { "@type": "BlogPosting",
+        "headline": "What Can You Manage with Free HR Software?",
+        "description": "Free HR software helps businesses manage employee records, HR letters, documents, an employee directory, payslips, information updates and basic HR reporting without a full HRMS.",
+        "author": {"@type":"Organization","name":"factoHR Editorial Team"},
+        "publisher": {"@type":"Organization","name":"Free HR Software by factoHR"},
+        "datePublished": "2026-06-01",
+        "dateModified": "2026-06-22",
+        "mainEntityOfPage": "https://freehrsoftware.in/blog/what-can-you-manage-with-free-hr-software/",
+        "inLanguage": "en-IN"
+      },
+      { "@type": "FAQPage", "mainEntity": [
+        {"@type":"Question","name":"Can free HR software replace Excel?","acceptedAnswer":{"@type":"Answer","text":"For core HR record-keeping, yes. Free HR software replaces scattered spreadsheets with structured employee profiles, searchable records, and ready letter and payslip templates. For attendance, leave and payroll automation you eventually need a full HRMS."}},
+        {"@type":"Question","name":"What is included in free HR software?","acceptedAnswer":{"@type":"Answer","text":"Most free HR software includes employee records, HR letters, employee document storage, an employee directory, payslip generation, information updates and basic HR reporting."}},
+        {"@type":"Question","name":"Is free HR software suitable for startups?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free HR software is ideal for startups and small teams that need structure for records, letters and payslips without paying for a full HRMS from day one."}},
+        {"@type":"Question","name":"Can I manage employee records using free HR software?","acceptedAnswer":{"@type":"Answer","text":"Yes. Managing employee records is the core function of free HR software. You can store names, designations, departments, joining dates, reporting managers and employee IDs in one profile."}},
+        {"@type":"Question","name":"What HR documents can free HR software generate?","acceptedAnswer":{"@type":"Answer","text":"You can generate common HR letters such as offer letters, appointment letters, experience letters and relieving letters, plus monthly payslips."}},
+        {"@type":"Question","name":"Does free HR software support payslip generation?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free HR software can generate clean payslips showing earnings, deductions and net pay that you can download and share."}},
+        {"@type":"Question","name":"When should a business move to a full HRMS?","acceptedAnswer":{"@type":"Answer","text":"Move to a full HRMS when you need attendance tracking, leave management, employee self-service, a mobile app, automated payroll or approval workflows as your team grows."}},
+        {"@type":"Question","name":"Is factoHR free?","acceptedAnswer":{"@type":"Answer","text":"factoHR offers a free plan for up to 20 employees that covers employee records, HR letters and payslips. Its full HRMS with attendance, leave and payroll is a paid upgrade."}}
+      ]}
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/related-links.css?v=1" />
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
+
+  <div class="readbar" id="readbar"></div>
+  <div data-site-header></div>
+
+  <main id="main" class="bg-white">
+    <article class="container-x py-10 lg:py-14">
+      <div class="mx-auto max-w-3xl">
+
+        <!-- Breadcrumb -->
+        <nav class="flex flex-wrap items-center gap-2 text-sm" aria-label="Breadcrumb">
+          <a href="/" class="font-semibold text-slate-500 transition hover:text-primary">Home</a>
+          <span class="text-slate-300">/</span>
+          <a href="/blog/" class="font-semibold text-slate-500 transition hover:text-primary">Blog</a>
+          <span class="text-slate-300">/</span>
+          <span class="font-semibold text-heading">Free HR Software</span>
+        </nav>
+
+        <!-- SECTION 2: Meta -->
+        <div class="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary ring-1 ring-primary/15">HR Software</span>
+          <span class="inline-flex items-center gap-1.5"><svg class="h-4 w-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg>factoHR Editorial Team</span>
+          <span class="inline-flex items-center gap-1.5"><svg class="h-4 w-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4" stroke-linecap="round"/></svg>Updated 22 Jun 2026</span>
+          <span class="inline-flex items-center gap-1.5"><svg class="h-4 w-4 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>9 min read</span>
+        </div>
+
+        <!-- SECTION 3: Title + intro -->
+        <h1 class="mt-5 font-display text-3xl font-extrabold leading-[1.15] tracking-tight text-heading sm:text-[2.6rem]">What Can You Manage with Free HR Software?</h1>
+        <p class="mt-5 font-reading text-lg leading-8 text-body">Many businesses start by managing employee information through spreadsheets, email folders, and manually created HR documents. As teams grow, these processes become harder to maintain.</p>
+        <p class="mt-4 font-reading text-lg leading-8 text-body"><a class="inline-link" href="/">Free HR software</a> helps businesses organize essential HR activities without investing in a complete HRMS from day one.</p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="https://go.factohr.com/" class="btn-primary">Start Free</a>
+          <a href="/payslip-generator/" class="btn-ghost">Try the free tools</a>
+        </div>
+      </div>
+
+      <!-- SECTION 1: Featured image -->
+      <figure class="mx-auto mt-8 max-w-5xl">
+        <img src="/assets/blog-free-hr-hero.png?v=1" alt="What can you manage with free HR software: employee records, HR letters, document storage, payslip generation, HR reports and secure data on an HR dashboard." class="w-full rounded-2xl border border-slate-200 shadow-soft" width="1536" height="1024" decoding="async" />
+      </figure>
+
+      <!-- SECTION 4: Quick Answer -->
+      <div class="mx-auto mt-10 max-w-3xl">
+        <div class="rounded-2xl border border-blue-100 bg-lightblue/70 p-6 sm:p-7">
+          <div class="flex items-center gap-2.5">
+            <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-primary text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></span>
+            <h2 class="font-display text-lg font-extrabold text-heading">Quick Answer</h2>
+          </div>
+          <p class="mt-3 font-reading text-heading"><span class="font-bold">Free HR software can help businesses manage:</span></p>
+          <ul class="mt-3 grid gap-x-6 gap-y-2.5 sm:grid-cols-2">
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="h-4.5 w-4.5 shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Records</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>HR Letters</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Documents</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Directory</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Payslip Generation</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Information Updates</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Basic HR Reporting</li>
+            <li class="flex items-center gap-2.5 font-reading text-sm font-semibold text-heading"><svg class="shrink-0 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="height:18px;width:18px"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>HR Process Standardization</li>
+          </ul>
+        </div>
+
+        <!-- Mobile TOC trigger -->
+        <button id="tocBtn" class="mt-8 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2.5 text-sm font-bold text-heading shadow-soft lg:hidden">
+          <svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h10"/></svg>
+          Contents
+        </button>
+      </div>
+
+      <!-- SECTION 5: 2-column layout -->
+      <div class="mx-auto mt-8 grid max-w-5xl gap-10 lg:grid-cols-[230px_minmax(0,1fr)]">
+
+        <!-- LEFT: progress + TOC -->
+        <aside class="hidden lg:block">
+          <div class="sticky top-28">
+            <div class="mb-4 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-soft">
+              <div class="flex items-center justify-between text-[11px] font-bold uppercase tracking-wide text-slate-400">
+                <span>Reading Progress</span>
+                <span data-progress-pct class="text-primary">0%</span>
+              </div>
+              <div class="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-100">
+                <div data-progress-bar class="h-full w-0 rounded-full bg-gradient-to-r from-primary to-accent transition-[width] duration-150"></div>
+              </div>
+            </div>
+            <p class="mb-1.5 px-3 text-[11px] font-bold uppercase tracking-wide text-slate-400">On this page</p>
+            <nav id="toc" class="border-l border-slate-200">
+              <a data-toc href="#overview" class="toc-link">Overview</a>
+              <a data-toc href="#why-free" class="toc-link">Why Businesses Start Free</a>
+              <a data-toc href="#employee-records" class="toc-link">Employee Records</a>
+              <a data-toc href="#hr-letters" class="toc-link">HR Letters</a>
+              <a data-toc href="#document-storage" class="toc-link">Employee Document Storage</a>
+              <a data-toc href="#employee-directory" class="toc-link">Employee Directory</a>
+              <a data-toc href="#payslip-generation" class="toc-link">Payslip Generation</a>
+              <a data-toc href="#information-updates" class="toc-link">Information Updates</a>
+              <a data-toc href="#hr-reporting" class="toc-link">Basic HR Reporting</a>
+              <a data-toc href="#process-standardization" class="toc-link">Process Standardization</a>
+              <a data-toc href="#not-included" class="toc-link">What It Does Not Include</a>
+              <a data-toc href="#when-to-upgrade" class="toc-link">When Should You Upgrade?</a>
+              <a data-toc href="#factohr-help" class="toc-link">How factoHR Helps</a>
+              <a data-toc href="#faqs" class="toc-link">FAQs</a>
+            </nav>
+            <div class="mt-5 rounded-2xl border border-blue-100 bg-lightblue/70 p-4">
+              <p class="font-display text-sm font-extrabold text-heading">Start free HR software</p>
+              <p class="mt-1 text-xs leading-5 text-body">Records, letters and payslips. Free for up to 20 employees.</p>
+              <a href="https://go.factohr.com/" class="btn-primary mt-3 w-full !px-4 !py-2.5 !text-xs">Start Free</a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- CENTER: content -->
+        <div class="prose-blog min-w-0">
+
+          <h2 id="overview" class="scroll-mt-28">Overview</h2>
+          <p class="mt-4"><span class="lead-answer">Free HR software gives small businesses a structured way to run everyday HR work</span>, without paying for a full HRMS on day one. Instead of scattered spreadsheets and email folders, your team keeps employee records, HR letters, documents, and payslips in one organized place. It is built for the early stage: a few employees, a tight budget, and HR handled by a founder or a single HR generalist.</p>
+
+          <h2 id="why-free" class="mt-12 scroll-mt-28">Why Businesses Start with Free HR Software</h2>
+          <p class="mt-4">Most teams do not begin with a full HRMS. They start free because early needs are about <span class="lead-answer">structure, not complexity</span>. The typical journey looks like this:</p>
+
+          <!-- infographic image: why businesses start with free HR software -->
+          <figure class="my-6">
+            <img src="/assets/blog-why-free-hr.png?v=1" alt="Why businesses start with free HR software: moving from Excel and scattered spreadsheets, to folders, to emails, to free HR software where everything is organized in one place." class="w-full rounded-2xl border border-slate-200 shadow-soft" width="1672" height="941" decoding="async" />
+          </figure>
+
+          <div class="my-6 grid gap-3 sm:grid-cols-2">
+            <div class="b-card p-4"><span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 class="mt-2.5">Limited Budget</h3><p class="mt-1 text-sm">Free tools deliver the basics at zero cost.</p></div>
+            <div class="b-card p-4"><span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21a6 6 0 0 1 12 0M16 14a6 6 0 0 1 5 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 class="mt-2.5">Small Teams</h3><p class="mt-1 text-sm">A handful of employees need clean records, not heavy modules.</p></div>
+            <div class="b-card p-4"><span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h10M18 15l2 2-2 2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3 class="mt-2.5">Manual Processes</h3><p class="mt-1 text-sm">Templates turn hours of manual work into minutes.</p></div>
+            <div class="b-card p-4"><span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" stroke-linejoin="round"/></svg></span><h3 class="mt-2.5">Need for Structure</h3><p class="mt-1 text-sm">A single source of truth keeps HR consistent as people join.</p></div>
+          </div>
+
+          <h2 id="employee-records" class="mt-12 scroll-mt-28">Employee Records</h2>
+          <p class="mt-4"><span class="lead-answer">Managing employee records is the core of any free HR software.</span> Each employee gets a single profile that holds their key details, so you stop hunting through spreadsheet rows and old emails.</p>
+
+          <div class="my-6 overflow-hidden rounded-2xl border border-slate-200 bg-surface shadow-soft">
+            <div class="flex items-center gap-2 border-b border-slate-200 bg-white px-5 py-3">
+              <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-primary/10 text-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0" stroke-linecap="round"/></svg></span>
+              <p class="text-sm font-extrabold text-heading">Employee Database Anatomy</p>
+            </div>
+            <dl class="grid grid-cols-2 gap-px bg-slate-200 text-sm sm:grid-cols-3">
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Name</dt><dd class="mt-1 font-bold text-heading">Nisha Patel</dd></div>
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Designation</dt><dd class="mt-1 font-bold text-heading">HR Executive</dd></div>
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Department</dt><dd class="mt-1 font-bold text-heading">Human Resources</dd></div>
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Joining Date</dt><dd class="mt-1 font-bold text-heading">15 Jun 2024</dd></div>
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Reporting Manager</dt><dd class="mt-1 font-bold text-heading">Ankit Shah</dd></div>
+              <div class="bg-white p-4"><dt class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Employee ID</dt><dd class="mt-1 font-bold text-heading">EMP-1042</dd></div>
+            </dl>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-3">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-emerald-700">Benefit</p><p class="mt-1 text-sm text-slate-700">One source of truth for every employee detail.</p></div>
+            <div class="rounded-2xl border border-blue-200 bg-blue-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-primary">Example</p><p class="mt-1 text-sm text-slate-700">Find an employee's ID and manager in one click.</p></div>
+            <div class="rounded-2xl border border-amber-200 bg-amber-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-amber-700">Limitation</p><p class="mt-1 text-sm text-slate-700">No automated attendance or payroll linked to records.</p></div>
+          </div>
+
+          <h2 id="hr-letters" class="mt-12 scroll-mt-28">HR Letters</h2>
+          <p class="mt-4"><span class="lead-answer">Free HR software lets you generate standard HR letters from templates in minutes.</span> You fill in a few details and the tool produces a clean, consistently formatted letter ready to download, no copy-pasting from old Word files.</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-5 shadow-soft sm:p-7">
+            <p class="mb-5 text-center text-sm font-bold text-slate-500">HR Letter Management</p>
+            <div class="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <div class="floaty rounded-xl border border-slate-200 bg-white p-4 text-center shadow-soft"><span class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/><path d="M14 3v4h4" stroke-linejoin="round"/></svg></span><p class="mt-2 text-xs font-bold text-heading">Offer Letter</p></div>
+              <div class="floaty-2 rounded-xl border border-slate-200 bg-white p-4 text-center shadow-soft"><span class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-violet-500/10 text-violet-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/><path d="M10 12h5M10 16h5" stroke-linecap="round"/></svg></span><p class="mt-2 text-xs font-bold text-heading">Appointment</p></div>
+              <div class="floaty-3 rounded-xl border border-slate-200 bg-white p-4 text-center shadow-soft"><span class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-accent/10 text-accent-dark"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/><circle cx="12" cy="13" r="2.2"/></svg></span><p class="mt-2 text-xs font-bold text-heading">Experience</p></div>
+              <div class="floaty-4 rounded-xl border border-slate-200 bg-white p-4 text-center shadow-soft"><span class="mx-auto flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/><path d="M9 14l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><p class="mt-2 text-xs font-bold text-heading">Relieving</p></div>
+            </div>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-3">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-emerald-700">Benefit</p><p class="mt-1 text-sm text-slate-700">Consistent, professional letters every time.</p></div>
+            <div class="rounded-2xl border border-blue-200 bg-blue-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-primary">Example</p><p class="mt-1 text-sm text-slate-700">Generate an offer letter for a new hire in minutes.</p></div>
+            <div class="rounded-2xl border border-amber-200 bg-amber-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-amber-700">Limitation</p><p class="mt-1 text-sm text-slate-700">No multi-level approval workflow on free plans.</p></div>
+          </div>
+          <p class="mt-4">Try it free: the <a class="inline-link" href="/offer-letter-generator/">offer letter generator</a>, <a class="inline-link" href="/experience-letter-generator/">experience letter generator</a>, and <a class="inline-link" href="/payslip-generator/">payslip generator</a> work without signup.</p>
+
+          <h2 id="document-storage" class="mt-12 scroll-mt-28">Employee Document Storage</h2>
+          <p class="mt-4"><span class="lead-answer">You can keep each employee's important documents in one digital folder</span>, instead of digging through email attachments and personal drives. Everything an employee submits stays attached to their profile.</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-5 shadow-soft sm:p-6">
+            <div class="flex items-center gap-3">
+              <span class="flex h-11 w-12 items-center justify-center rounded-xl bg-amber-400/20 text-amber-600"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z" stroke-linejoin="round"/></svg></span>
+              <div><p class="text-sm font-extrabold text-heading">Digital Employee Folder</p><p class="text-xs text-slate-400">Nisha Patel &middot; 5 files</p></div>
+            </div>
+            <div class="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+              <div class="rounded-xl border border-slate-200 bg-white p-3 text-center"><span class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-rose-100 text-rose-500"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/></svg></span><p class="mt-1.5 text-[11px] font-bold text-heading">PAN</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-3 text-center"><span class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-emerald-100 text-emerald-600"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/></svg></span><p class="mt-1.5 text-[11px] font-bold text-heading">Aadhaar</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-3 text-center"><span class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 text-primary"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/></svg></span><p class="mt-1.5 text-[11px] font-bold text-heading">Certificates</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-3 text-center"><span class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-amber-100 text-amber-600"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/></svg></span><p class="mt-1.5 text-[11px] font-bold text-heading">Offer Letter</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-3 text-center"><span class="mx-auto flex h-8 w-8 items-center justify-center rounded-lg bg-violet-100 text-violet-600"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3h7l4 4v14H7z" stroke-linejoin="round"/></svg></span><p class="mt-1.5 text-[11px] font-bold text-heading">Agreement</p></div>
+            </div>
+          </div>
+
+          <h2 id="employee-directory" class="mt-12 scroll-mt-28">Employee Directory</h2>
+          <p class="mt-4"><span class="lead-answer">A free HR tool gives you a searchable company directory</span> so anyone can quickly find a colleague's role, department, and reporting line, useful as soon as new people join.</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-6 shadow-soft">
+            <p class="mb-4 text-center text-sm font-bold text-slate-500">Organization Directory</p>
+            <div class="flex flex-col items-center">
+              <div class="rounded-xl border border-primary/20 bg-white px-4 py-2.5 text-center shadow-soft"><p class="text-sm font-extrabold text-heading">Ankit Shah</p><p class="text-[11px] text-body">Founder &amp; CEO</p></div>
+              <span class="h-6 w-px bg-slate-300"></span>
+              <div class="grid w-full grid-cols-3 gap-3">
+                <div class="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-center shadow-soft"><p class="text-xs font-bold text-heading">Nisha Patel</p><p class="text-[10px] text-body">HR &middot; Manager</p></div>
+                <div class="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-center shadow-soft"><p class="text-xs font-bold text-heading">Rohan Mehta</p><p class="text-[10px] text-body">Engineering</p></div>
+                <div class="rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-center shadow-soft"><p class="text-xs font-bold text-heading">Sara Khan</p><p class="text-[10px] text-body">Sales</p></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MID-ARTICLE CTA (editorial card) -->
+          <div class="my-10 flex flex-col items-start gap-4 rounded-2xl border border-blue-100 bg-lightblue/70 p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6">
+            <div>
+              <h3 class="font-display text-lg font-extrabold text-heading">Still Managing HR Through Excel?</h3>
+              <p class="mt-1 font-reading text-sm text-body">Organize employee records, HR letters, and payslips from one place.</p>
+            </div>
+            <a href="https://go.factohr.com/" class="btn-primary shrink-0">Start Free</a>
+          </div>
+
+          <h2 id="payslip-generation" class="mt-12 scroll-mt-28">Payslip Generation</h2>
+          <p class="mt-4"><span class="lead-answer">Free HR software can generate clean, professional payslips</span> showing earnings, deductions, and net pay, ready to download and share with employees each month.</p>
+
+          <div class="my-6 grid gap-3 sm:grid-cols-3">
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/50 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-emerald-700">Earnings</p><ul class="mt-2 space-y-1 text-sm text-slate-700"><li class="flex justify-between"><span>Basic</span><span class="font-bold">&#8377;30,000</span></li><li class="flex justify-between"><span>HRA</span><span class="font-bold">&#8377;15,000</span></li><li class="flex justify-between"><span>Allowances</span><span class="font-bold">&#8377;7,000</span></li></ul></div>
+            <div class="rounded-2xl border border-rose-200 bg-rose-50/50 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-rose-600">Deductions</p><ul class="mt-2 space-y-1 text-sm text-slate-700"><li class="flex justify-between"><span>PF</span><span class="font-bold">&#8377;1,800</span></li><li class="flex justify-between"><span>Prof. Tax</span><span class="font-bold">&#8377;200</span></li><li class="flex justify-between"><span>TDS</span><span class="font-bold">&#8377;2,200</span></li></ul></div>
+            <div class="flex flex-col justify-center rounded-2xl border border-primary/20 bg-primary/5 p-4 text-center"><p class="text-[11px] font-bold uppercase tracking-wide text-primary">Net Pay</p><p class="mt-1 font-display text-2xl font-extrabold text-heading">&#8377;47,800</p><p class="text-[11px] text-body">Credited to employee</p></div>
+          </div>
+
+          <h2 id="information-updates" class="mt-12 scroll-mt-28">Employee Information Updates</h2>
+          <p class="mt-4"><span class="lead-answer">When an employee's details change, you update the profile once</span>, a new designation, department, or contact number, and the record stays correct everywhere it is used.</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-6 shadow-soft">
+            <div class="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
+              <div class="flex-1 rounded-xl border border-slate-200 bg-white p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Before Update</p><p class="mt-1 text-sm font-bold text-heading">HR Executive</p></div>
+              <span class="mx-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><svg class="h-5 w-5 rotate-90 sm:rotate-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg></span>
+              <div class="flex-1 rounded-xl border border-dashed border-primary/40 bg-primary/5 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-primary">Profile Update</p><p class="mt-1 text-sm font-bold text-heading">Edit &middot; Save</p></div>
+              <span class="mx-auto flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><svg class="h-5 w-5 rotate-90 sm:rotate-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg></span>
+              <div class="flex-1 rounded-xl border border-emerald-200 bg-emerald-50/60 p-4"><p class="text-[11px] font-bold uppercase tracking-wide text-emerald-700">Updated Profile</p><p class="mt-1 text-sm font-bold text-heading">HR Manager</p></div>
+            </div>
+          </div>
+
+          <h2 id="hr-reporting" class="mt-12 scroll-mt-28">Basic HR Reporting</h2>
+          <p class="mt-4"><span class="lead-answer">You get basic HR reporting</span>, simple counts and lists such as total headcount, department split, and recent joiners, enough to answer everyday questions quickly.</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-5 shadow-soft sm:p-6">
+            <p class="mb-4 text-sm font-bold text-slate-500">Mini HR Dashboard</p>
+            <div class="grid gap-3 sm:grid-cols-4">
+              <div class="rounded-xl border border-slate-200 bg-white p-4"><p class="text-[11px] text-slate-400">Total Employees</p><p class="font-display text-2xl font-extrabold text-heading">20</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-4"><p class="text-[11px] text-slate-400">Departments</p><p class="font-display text-2xl font-extrabold text-heading">5</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-4"><p class="text-[11px] text-slate-400">New Joiners</p><p class="font-display text-2xl font-extrabold text-heading">3</p></div>
+              <div class="rounded-xl border border-slate-200 bg-white p-4"><p class="text-[11px] text-slate-400">Workforce</p><div class="mt-2 flex h-9 items-end gap-1"><div class="flex-1 rounded-t bg-gradient-to-t from-blue-300 to-primary" style="height:40%"></div><div class="flex-1 rounded-t bg-gradient-to-t from-blue-300 to-primary" style="height:65%"></div><div class="flex-1 rounded-t bg-gradient-to-t from-blue-300 to-primary" style="height:85%"></div><div class="flex-1 rounded-t bg-gradient-to-t from-blue-300 to-primary" style="height:100%"></div></div></div>
+            </div>
+          </div>
+
+          <h2 id="process-standardization" class="mt-12 scroll-mt-28">HR Process Standardization</h2>
+          <p class="mt-4"><span class="lead-answer">Free HR software standardizes how you create letters and store records</span>, so every document follows the same format and nothing depends on who made it.</p>
+
+          <div class="my-6 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft"><p class="inline-flex items-center gap-2 text-sm font-bold text-rose-500"><span class="h-2 w-2 rounded-full bg-rose-400"></span>Before</p><ul class="mt-3 space-y-2 text-sm text-slate-600"><li class="flex items-center gap-2"><svg class="h-4 w-4 text-rose-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>Different formats</li><li class="flex items-center gap-2"><svg class="h-4 w-4 text-rose-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>Different letters</li><li class="flex items-center gap-2"><svg class="h-4 w-4 text-rose-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg>Different records</li></ul></div>
+            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/40 p-5 shadow-soft"><p class="inline-flex items-center gap-2 text-sm font-bold text-emerald-700"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>After</p><ul class="mt-3 space-y-2 text-sm text-slate-700"><li class="flex items-center gap-2"><svg class="h-4 w-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Standardized templates</li><li class="flex items-center gap-2"><svg class="h-4 w-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Consistent records</li><li class="flex items-center gap-2"><svg class="h-4 w-4 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Structured HR process</li></ul></div>
+          </div>
+
+          <h2 id="not-included" class="mt-12 scroll-mt-28">What Free HR Software Usually Does Not Include</h2>
+          <p class="mt-4"><span class="lead-answer">Free HR software focuses on records and documents.</span> It usually does not include advanced modules, full attendance, leave management, employee self-service, mobile apps, and automated payroll. Those belong to a full HRMS.</p>
+
+          <div class="my-6 grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-blue-200 bg-lightblue/60 p-5 shadow-soft">
+              <p class="font-display text-base font-extrabold text-heading">Free HR Software</p>
+              <ul class="mt-3 space-y-2 text-sm">
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Records</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>HR Letters</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Documents</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Payslips</li>
+                <li class="flex items-center gap-2 text-slate-400"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14" stroke-linecap="round"/></svg>Limited Attendance</li>
+                <li class="flex items-center gap-2 text-slate-400"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14" stroke-linecap="round"/></svg>Limited Leave</li>
+              </ul>
+            </div>
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-soft">
+              <p class="font-display text-base font-extrabold text-heading">Full HRMS</p>
+              <ul class="mt-3 space-y-2 text-sm">
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Attendance</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Leave</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee Self-Service</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Workflow Automation</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Reports</li>
+                <li class="flex items-center gap-2 font-semibold text-heading"><svg class="h-4 w-4 text-accent-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobile App</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 id="when-to-upgrade" class="mt-12 scroll-mt-28">When Should You Upgrade?</h2>
+          <p class="mt-4"><span class="lead-answer">Upgrade when manual HR work starts slowing you down</span>, when you need attendance tracking, leave workflows, self-service, and payroll automation as the team grows. Most businesses move through these stages:</p>
+
+          <div class="my-6 rounded-2xl border border-slate-200 bg-surface p-6 shadow-soft">
+            <ol class="relative space-y-5 before:absolute before:left-[15px] before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200">
+              <li class="relative flex gap-4"><span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-slate-300 text-xs font-bold text-white ring-4 ring-surface">1</span><div><p class="font-bold text-heading">Excel / Spreadsheets</p><p class="text-sm text-body">Manual records, easy to lose track as you grow.</p></div></li>
+              <li class="relative flex gap-4"><span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white ring-4 ring-surface">2</span><div><p class="font-bold text-primary">Free HR Software <span class="ml-1 rounded-full bg-primary/10 px-2 py-0.5 text-[10px] font-bold">You are here</span></p><p class="text-sm text-body">Structured records, letters, documents and payslips.</p></div></li>
+              <li class="relative flex gap-4"><span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent text-xs font-bold text-white ring-4 ring-surface">3</span><div><p class="font-bold text-heading">Core HR</p><p class="text-sm text-body">Add attendance, leave and basic self-service.</p></div></li>
+              <li class="relative flex gap-4"><span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-heading text-xs font-bold text-white ring-4 ring-surface">4</span><div><p class="font-bold text-heading">Full HRMS</p><p class="text-sm text-body">Automated payroll, workflows, mobile app and reports.</p></div></li>
+            </ol>
+          </div>
+
+          <h2 id="factohr-help" class="mt-12 scroll-mt-28">How factoHR Helps Small Businesses Start Free</h2>
+          <p class="mt-4"><a class="inline-link" href="/">factoHR</a> is a full HR and payroll platform, and its <span class="lead-answer">free plan is built for small teams getting organized for the first time</span>. It covers the essentials without an upfront cost.</p>
+          <p class="mt-4">On the free plan you can handle <strong class="text-heading">employee data management</strong>, keeping each profile in one place, along with <strong class="text-heading">letter generation</strong> for offer, appointment, experience and relieving letters, and <strong class="text-heading">payslip generation</strong> with earnings, deductions and net pay. It is <strong class="text-heading">free forever for up to 20 employees</strong>, so you can start small and move to factoHR's full HRMS only when you actually need attendance, leave and automated payroll.</p>
+
+        </div>
+      </div>
+
+      <!-- SECTION 18: FAQ -->
+      <section id="faqs" class="faq mx-auto mt-14 max-w-3xl scroll-mt-28">
+        <div class="text-center">
+          <span class="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3.5 py-1.5 text-sm font-bold text-primary ring-1 ring-primary/15">FAQ</span>
+          <h2 class="mt-4 font-display text-2xl font-extrabold text-heading sm:text-3xl">Frequently asked questions</h2>
+        </div>
+        <div class="mt-7 space-y-3">
+          <details>
+            <summary>Can free HR software replace Excel?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">For core HR record-keeping, yes. Free HR software replaces scattered spreadsheets with structured employee profiles, searchable records, and ready letter and payslip templates. For attendance, leave and payroll automation you eventually need a full HRMS.</p>
+          </details>
+          <details>
+            <summary>What is included in free HR software?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">Most free HR software includes employee records, HR letters, employee document storage, an employee directory, payslip generation, information updates and basic HR reporting.</p>
+          </details>
+          <details>
+            <summary>Is free HR software suitable for startups?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">Yes. Free HR software is ideal for startups and small teams that need structure for records, letters and payslips without paying for a full HRMS from day one.</p>
+          </details>
+          <details>
+            <summary>Can I manage employee records using free HR software?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">Yes. Managing employee records is the core function of free HR software. You can store names, designations, departments, joining dates, reporting managers and employee IDs in one profile.</p>
+          </details>
+          <details>
+            <summary>What HR documents can free HR software generate?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">You can generate common HR letters such as offer letters, appointment letters, experience letters and relieving letters, plus monthly payslips.</p>
+          </details>
+          <details>
+            <summary>Does free HR software support payslip generation?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">Yes. Free HR software can generate clean payslips showing earnings, deductions and net pay that you can download and share.</p>
+          </details>
+          <details>
+            <summary>When should a business move to a full HRMS?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">Move to a full HRMS when you need attendance tracking, leave management, employee self-service, a mobile app, automated payroll or approval workflows as your team grows.</p>
+          </details>
+          <details>
+            <summary>Is factoHR free?<svg class="chev h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></summary>
+            <p class="faq-a">factoHR offers a free plan for up to 20 employees that covers employee records, HR letters and payslips. Its full HRMS with attendance, leave and payroll is a paid upgrade.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- SECTION 19: Author box -->
+      <div class="mx-auto mt-12 max-w-3xl">
+        <div class="flex items-start gap-4 rounded-2xl border border-slate-200 bg-surface p-5">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z" stroke-linejoin="round"/></svg></span>
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wide text-slate-400">Written by</p>
+            <p class="font-display text-base font-extrabold text-heading">factoHR Editorial Team</p>
+            <p class="mt-1 font-reading text-sm leading-6 text-body">We write practical HR guides for small businesses in India, covering records, letters, payslips and when to move from spreadsheets to HR software.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 20: Related articles -->
+      <div class="mx-auto mt-12 max-w-5xl">
+        <h2 class="font-display text-xl font-extrabold text-heading">Related reads</h2>
+        <div class="mt-5 grid gap-4 sm:grid-cols-3">
+          <a href="/" class="b-card group p-5 transition hover:-translate-y-1 hover:shadow-float">
+            <span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16v13H4z" stroke-linejoin="round"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M8 12h8M8 16h5" stroke-linecap="round"/></svg></span>
+            <h3 class="mt-3 font-display text-base font-bold text-heading group-hover:text-primary">Employee Record Management System</h3>
+            <p class="mt-1.5 text-sm text-body">How to keep every employee detail organized in one place.</p>
+          </a>
+          <a href="/" class="b-card group p-5 transition hover:-translate-y-1 hover:shadow-float">
+            <span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21a6 6 0 0 1 12 0" stroke-linecap="round"/></svg></span>
+            <h3 class="mt-3 font-display text-base font-bold text-heading group-hover:text-primary">HR Software for Small Businesses</h3>
+            <p class="mt-1.5 text-sm text-body">What small teams really need from HR software.</p>
+          </a>
+          <a href="/" class="b-card group p-5 transition hover:-translate-y-1 hover:shadow-float">
+            <span class="chip-icon"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h7v13H4zM13 4h7v16h-7z" stroke-linejoin="round"/></svg></span>
+            <h3 class="mt-3 font-display text-base font-bold text-heading group-hover:text-primary">Manual HR vs HR Software</h3>
+            <p class="mt-1.5 text-sm text-body">Where manual HR breaks down, and what changes with software.</p>
+          </a>
+        </div>
+      </div>
+
+      <!-- SECTION 21: Final CTA (editorial, minimal) -->
+      <div class="mx-auto mt-12 max-w-3xl">
+        <div class="rounded-2xl border border-blue-100 bg-lightblue/70 p-7 text-center sm:p-9">
+          <h2 class="font-display text-2xl font-extrabold text-heading">Ready to Move Beyond Spreadsheets?</h2>
+          <p class="mx-auto mt-3 max-w-lg font-reading text-body">Start organizing employee records, HR letters, and payslips with free HR software.</p>
+          <a href="https://go.factohr.com/" class="btn-primary mt-6">Start Free <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg></a>
+        </div>
+      </div>
+
+    </article>
+  </main>
+
+  <!-- Mobile TOC drawer -->
+  <div id="tocDrawer" class="fixed inset-0 z-[65] hidden lg:hidden">
+    <div class="absolute inset-0 bg-heading/40 backdrop-blur-sm" data-toc-close></div>
+    <nav class="absolute left-0 top-0 h-full w-[80%] max-w-xs overflow-y-auto bg-white p-5 shadow-2xl">
+      <div class="mb-4 flex items-center justify-between">
+        <p class="text-sm font-extrabold text-heading">On this page</p>
+        <button data-toc-close class="flex h-8 w-8 items-center justify-center rounded-full text-slate-400 hover:bg-slate-100"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" stroke-linecap="round"/></svg></button>
+      </div>
+      <div class="border-l border-slate-200">
+        <a data-toc data-drawer-link href="#overview" class="toc-link">Overview</a>
+        <a data-toc data-drawer-link href="#why-free" class="toc-link">Why Businesses Start Free</a>
+        <a data-toc data-drawer-link href="#employee-records" class="toc-link">Employee Records</a>
+        <a data-toc data-drawer-link href="#hr-letters" class="toc-link">HR Letters</a>
+        <a data-toc data-drawer-link href="#document-storage" class="toc-link">Employee Document Storage</a>
+        <a data-toc data-drawer-link href="#employee-directory" class="toc-link">Employee Directory</a>
+        <a data-toc data-drawer-link href="#payslip-generation" class="toc-link">Payslip Generation</a>
+        <a data-toc data-drawer-link href="#information-updates" class="toc-link">Information Updates</a>
+        <a data-toc data-drawer-link href="#hr-reporting" class="toc-link">Basic HR Reporting</a>
+        <a data-toc data-drawer-link href="#process-standardization" class="toc-link">Process Standardization</a>
+        <a data-toc data-drawer-link href="#not-included" class="toc-link">What It Does Not Include</a>
+        <a data-toc data-drawer-link href="#when-to-upgrade" class="toc-link">When Should You Upgrade?</a>
+        <a data-toc data-drawer-link href="#factohr-help" class="toc-link">How factoHR Helps</a>
+        <a data-toc data-drawer-link href="#faqs" class="toc-link">FAQs</a>
+      </div>
+    </nav>
+  </div>
+
+  <div data-related-links></div>
+  <div data-site-footer></div>
+
+  <script src="/assets/site-shell.js?v=8"></script>
+  <script>
+    (function () {
+      // Reading progress (top bar + TOC indicator)
+      var bar = document.getElementById('readbar');
+      var tocBar = document.querySelector('[data-progress-bar]');
+      var tocPct = document.querySelector('[data-progress-pct]');
+      function progress() {
+        var h = document.documentElement;
+        var max = h.scrollHeight - h.clientHeight;
+        var pct = max > 0 ? Math.min(100, Math.max(0, (h.scrollTop / max) * 100)) : 0;
+        if (bar) bar.style.width = pct + '%';
+        if (tocBar) tocBar.style.width = pct + '%';
+        if (tocPct) tocPct.textContent = Math.round(pct) + '%';
+      }
+      window.addEventListener('scroll', progress, { passive: true });
+      window.addEventListener('resize', progress);
+      progress();
+
+      // TOC active highlighting
+      var links = [].slice.call(document.querySelectorAll('[data-toc]'));
+      var map = {};
+      links.forEach(function (l) { var id = l.getAttribute('href').slice(1); (map[id] = map[id] || []).push(l); });
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) {
+              links.forEach(function (l) { l.classList.remove('is-active'); });
+              (map[e.target.id] || []).forEach(function (l) { l.classList.add('is-active'); });
+            }
+          });
+        }, { rootMargin: '-15% 0px -75% 0px', threshold: 0 });
+        Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+      }
+
+      // Mobile TOC drawer
+      var drawer = document.getElementById('tocDrawer');
+      var openBtn = document.getElementById('tocBtn');
+      function closeDrawer() { drawer.classList.add('hidden'); document.body.style.overflow = ''; }
+      if (openBtn) openBtn.addEventListener('click', function () { drawer.classList.remove('hidden'); document.body.style.overflow = 'hidden'; });
+      drawer.addEventListener('click', function (e) { if (e.target.closest('[data-toc-close]') || e.target.closest('[data-drawer-link]')) closeDrawer(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !drawer.classList.contains('hidden')) closeDrawer(); });
+    })();
+  </script>
+  <script src="/assets/related-links.js?v=1" defer></script>
+</body>
+</html>

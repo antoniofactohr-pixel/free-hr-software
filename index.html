@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ============================================================
+       PRIMARY SEO META  (content used exactly as supplied)
+       ============================================================ -->
+  <title>Free HR Software for Small Teams in India</title>
+  <meta name="description" content="Free HRIS to manage employee data, generate letters &amp; payslips. Up to 20 employees, no credit card." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="keywords" content="free HR software, free HRIS, payslip generator, HR letter generator, HR software India, small business HR" />
+  <meta name="author" content="factoHR" />
+  <link rel="canonical" href="https://freehrsoftware.in/" />
+  <meta name="theme-color" content="#2563EB" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Free HR Software by factoHR" />
+  <meta property="og:title" content="Free HR Software for Small Teams in India" />
+  <meta property="og:description" content="Free HRIS to manage employee data, generate letters &amp; payslips. Up to 20 employees, no credit card." />
+  <meta property="og:url" content="https://freehrsoftware.in/" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:image" content="https://freehrsoftware.in/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free HR Software for Small Teams in India" />
+  <meta name="twitter:description" content="Free HRIS to manage employee data, generate letters &amp; payslips. Up to 20 employees, no credit card." />
+  <meta name="twitter:image" content="https://freehrsoftware.in/assets/og-image.png" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232563EB'/%3E%3Ccircle cx='16' cy='10.5' r='3.4' fill='white'/%3E%3Cpath d='M6 15 Q16 12 26 15 L16 16.6 Z' fill='white'/%3E%3Cpath d='M13.8 15.4 L16 27 L18.2 15.4 Z' fill='white'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <!-- ============================================================
+       FONTS — Poppins (Google Fonts)
+       ============================================================ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- ============================================================
+       TAILWIND CSS (CDN — for local testing only)
+       ============================================================ -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#2563EB', dark: '#1D4ED8', light: '#3B82F6' },
+            accent:  { DEFAULT: '#14B8A6', dark: '#0F766E', light: '#2DD4BF' },
+            heading: '#0F172A',   /* dark navy — all H1/H2/H3 */
+            body:    '#475569',   /* grey slate — paragraph text */
+            surface: '#F8FAFC',   /* light bg — alternating sections */
+          },
+          fontFamily: {
+            sans: ['Poppins', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', 'sans-serif'],
+            display: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft:      '0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.06)',
+            card:      '0 4px 24px rgba(15,23,42,.08)',
+            cardhover: '0 18px 48px rgba(37,99,235,.16)',
+            header:    '0 6px 24px rgba(15,23,42,.08)',
+            float:     '0 12px 40px rgba(15,23,42,.14)',
+          },
+          keyframes: {
+            floaty:  { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+            floaty2: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(9px)' } },
+          },
+          animation: {
+            floaty:  'floaty 6s ease-in-out infinite',
+            floaty2: 'floaty2 7.5s ease-in-out infinite',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Tailwind component classes (Play CDN supports @apply) -->
+  <style type="text/tailwindcss">
+    @layer components {
+      .container-x  { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+      .section-pad  { @apply py-16 sm:py-20 lg:py-24; }
+
+      .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-6 py-3.5 text-base font-semibold text-white shadow-soft
+               transition duration-200 cursor-pointer hover:bg-primary-dark hover:-translate-y-0.5 hover:shadow-cardhover
+               focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/40;
+      }
+      .btn-ghost {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-3.5 text-base font-semibold text-heading
+               ring-1 ring-inset ring-slate-200 transition duration-200 cursor-pointer hover:text-primary hover:ring-primary
+               focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/20;
+      }
+      .btn-onnavy {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-3.5 text-base font-semibold text-primary shadow-float
+               transition duration-200 cursor-pointer hover:bg-slate-100 hover:-translate-y-0.5
+               focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-white/50;
+      }
+      .nav-link {
+        @apply inline-flex items-center gap-1 rounded-full px-4 py-2 text-[15px] font-medium text-body transition
+               hover:bg-slate-100 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30;
+      }
+      .eyebrow {
+        @apply inline-flex items-center gap-2 rounded-full bg-accent/10 px-3.5 py-1.5 text-sm font-semibold text-accent-dark ring-1 ring-inset ring-accent/20;
+      }
+      .feature-icon {
+        @apply flex h-12 w-12 items-center justify-center rounded-xl bg-accent/10 text-accent-dark ring-1 ring-inset ring-accent/15;
+      }
+    }
+  </style>
+
+  <!-- ============================================================
+       CUSTOM CSS — scroll behaviour, reveal animations, a11y
+       ============================================================ -->
+  <style>
+    html { scroll-padding-top: 6rem; }
+    body { font-family: 'Poppins', system-ui, sans-serif; color: #475569; background: #ffffff; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    h1, h2, h3, h4 { color: #0F172A; letter-spacing: 0; }
+
+    [x-cloak] { display: none !important; }
+
+    /* Scroll-reveal — only applied when JS is present (progressive enhancement) */
+    .js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .6s cubic-bezier(.22,.61,.36,1), transform .6s cubic-bezier(.22,.61,.36,1); transition-delay: var(--rd, 0ms); will-change: opacity, transform; }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* Decorative dotted grid */
+    .dot-grid { background-image: radial-gradient(#cbd5e1 1px, transparent 1px); background-size: 22px 22px; }
+
+    /* Hero image gentle continuous float */
+    @keyframes heroFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    .hero-float { animation: heroFloat 5.5s ease-in-out infinite; will-change: transform; }
+    @media (prefers-reduced-motion: reduce) { .hero-float { animation: none !important; } }
+
+    /* Benefits coverflow carousel */
+    .bstage { position: relative; }
+    .bslide { position: absolute; top: 0; left: 50%; width: 86%; transform: translateX(-50%); transition: transform .6s cubic-bezier(.22,.61,.36,1), opacity .55s ease, box-shadow .3s ease, border-color .3s ease; will-change: transform, opacity; cursor: pointer; }
+    @media (min-width: 640px) { .bslide { width: 58%; } }
+    @media (min-width: 1024px) { .bslide { width: 50%; } }
+    .bslide.is-active { cursor: default; border-color: rgba(37,99,235,.45); }
+    .bdot { height: 8px; width: 8px; border-radius: 9999px; background: #cbd5e1; transition: width .3s ease, background-color .3s ease; }
+    .bdot.is-on { width: 26px; background: #2563EB; }
+    .benav { display: inline-flex; height: 44px; width: 44px; align-items: center; justify-content: center; border-radius: 9999px; border: 1px solid #e2e8f0; background: #fff; color: #2563EB; box-shadow: 0 8px 20px -10px rgba(15,23,42,.25); transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease; }
+    .benav:hover { background: #2563EB; color: #fff; border-color: #2563EB; transform: translateY(-1px); }
+    @media (prefers-reduced-motion: reduce) { .bslide { transition: opacity .3s ease; } }
+
+    /* Step rows — zig-zag slide-in reveal (driven by parent .reveal.is-visible) */
+    .js .reveal .step-text { opacity: 0; transform: translateX(-34px); transition: opacity .7s ease .12s, transform .75s cubic-bezier(.22,.61,.36,1) .12s; }
+    .js .reveal .step-visual { opacity: 0; transform: translateX(34px); transition: opacity .7s ease .12s, transform .75s cubic-bezier(.22,.61,.36,1) .12s; }
+    .js .reveal.flip .step-text { transform: translateX(34px); }
+    .js .reveal.flip .step-visual { transform: translateX(-34px); }
+    .js .reveal.is-visible .step-text, .js .reveal.is-visible .step-visual { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .js .reveal .step-text, .js .reveal .step-visual { opacity: 1 !important; transform: none !important; transition: none !important; } }
+
+    /* Pinned stacking steps — section pins, boxes stack at one spot as you scroll */
+    .js .step-pin { position: sticky; top: 0; min-height: 100vh; display: flex; align-items: center; }
+    .step-card { will-change: transform; }
+
+    /* Nav dropdown link */
+    .menu-item { display:flex; gap:.75rem; align-items:flex-start; border-radius:.75rem; padding:.7rem .75rem; transition: background-color .15s ease; }
+    .menu-item:hover { background:#F8FAFC; }
+
+    /* Comparison table */
+    .cmp-table th, .cmp-table td { white-space: nowrap; }
+    .cmp-table tbody tr { transition: background-color .15s ease; }
+    .cmp-table thead th:nth-child(2) { background-color: #DBEAFE; }
+    .cmp-table tbody td:nth-child(2) { background-color: rgba(219,234,254,.40); }
+    .cmp-table th:nth-child(2), .cmp-table td:nth-child(2) { box-shadow: inset 1px 0 0 rgba(37,99,235,.14), inset -1px 0 0 rgba(37,99,235,.14); }
+    .cmp-table tbody tr:hover > * { background-color: rgba(37,99,235,.06); }
+
+    /* ---- Slide-style primary CTA: visual slider, one-tap link ---- */
+    .slide-cta { position: relative; display: block; height: 3.75rem; border-radius: 9999px; background: #ffffff; border: 1px solid #e2e8f0; box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 22px rgba(37,99,235,.10); overflow: hidden; -webkit-tap-highlight-color: transparent; }
+    .slide-cta:focus-visible { outline: 3px solid rgba(37,99,235,.45); outline-offset: 2px; }
+    .slide-cta-fill { position: absolute; inset: 0; background: linear-gradient(90deg, #2563EB 0%, #14B8A6 100%); transform: scaleX(0); transform-origin: left center; transition: transform .45s cubic-bezier(.5,0,.2,1); }
+    .slide-cta:hover .slide-cta-fill, .slide-cta:focus-visible .slide-cta-fill { transform: scaleX(1); }
+    .slide-cta-label { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 0 3.5rem; font-weight: 700; font-size: 1rem; color: #0F172A; transition: color .25s ease; }
+    .slide-cta:hover .slide-cta-label, .slide-cta:focus-visible .slide-cta-label { color: #ffffff; }
+    .slide-cta-knob { position: absolute; top: 6px; left: 6px; height: calc(3.75rem - 12px); width: calc(3.75rem - 12px); border-radius: 9999px; background: #2563EB; color: #ffffff; display: flex; align-items: center; justify-content: center; z-index: 2; transition: left .45s cubic-bezier(.5,0,.2,1), background .25s ease; }
+    .slide-cta:hover .slide-cta-knob, .slide-cta:focus-visible .slide-cta-knob { left: calc(100% - (3.75rem - 12px) - 6px); background: #0F172A; }
+    .slide-cta-knob svg { animation: nudge 1.5s ease-in-out infinite; }
+    .slide-cta:hover .slide-cta-knob svg, .slide-cta:focus-visible .slide-cta-knob svg { animation: none; }
+    @keyframes nudge { 0%, 100% { transform: translateX(-2px); } 50% { transform: translateX(4px); } }
+
+    /* Respect users who prefer reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .animate-ping, .animate-floaty, .animate-floaty2 { animation: none !important; }
+      * { scroll-behavior: auto !important; }
+    }
+
+    /* Thin custom scrollbar for the comparison table on mobile */
+    .scroll-x::-webkit-scrollbar { height: 8px; }
+    .scroll-x::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+
+    /* ---- Logo marquee ("train" of client logos) ---- */
+    .logo-marquee { position: relative; }
+    .logo-marquee::before, .logo-marquee::after { content: ""; position: absolute; top: 0; bottom: 0; width: 56px; z-index: 2; pointer-events: none; }
+    .logo-marquee::before { left: 0; background: linear-gradient(90deg, #F8FAFC, rgba(248,250,252,0)); }
+    .logo-marquee::after { right: 0; background: linear-gradient(270deg, #F8FAFC, rgba(248,250,252,0)); }
+    .logo-track { animation: marquee var(--marquee-duration, 40s) linear infinite; }
+    .logo-marquee:hover .logo-track { animation-play-state: paused; }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    /* ---- Animated three-step flow: sequential entrance + continuous "active step" walker ---- */
+    .steps-flow .step-card { opacity: 0; transform: translateY(30px); transition: opacity .55s ease, transform .55s cubic-bezier(.22,.61,.36,1); transition-delay: calc(var(--i) * 220ms); }
+    .steps-flow.in-view .step-card { opacity: 1; transform: none; }
+    /* continuous active-lift cycle that walks 1 -> 2 -> 3, looping forever */
+    .steps-flow.in-view .step-card > div { animation: cardWalk 4.8s ease-in-out infinite; animation-delay: calc(1.5s + var(--i) * 1.6s); }
+    @keyframes cardWalk {
+      0% { transform: translateY(0); box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.06); }
+      7% { transform: translateY(-12px); box-shadow: 0 22px 48px rgba(37,99,235,.20); }
+      22% { transform: translateY(-7px); box-shadow: 0 16px 38px rgba(37,99,235,.15); }
+      36%, 100% { transform: translateY(0); box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 8px 24px rgba(15,23,42,.06); }
+    }
+    .steps-flow .step-badge { opacity: 0; transition: opacity .5s ease; transition-delay: calc(var(--i) * 220ms + 160ms); }
+    .steps-flow.in-view .step-badge { opacity: 1; animation: badgeWalk 4.8s ease-in-out infinite; animation-delay: calc(1.5s + var(--i) * 1.6s); }
+    @keyframes badgeWalk { 0% { transform: scale(1); } 7% { transform: scale(1.22); } 22% { transform: scale(1.08); } 36%, 100% { transform: scale(1); } }
+    .steps-line-fill { transform: scaleX(0); transform-origin: left center; transition: transform 1.4s cubic-bezier(.4,0,.2,1) .2s; }
+    .steps-flow.in-view .steps-line-fill { transform: scaleX(1); }
+    .steps-comet { left: 0; opacity: 0; }
+    .steps-flow.in-view .steps-comet { animation: comet 3.4s cubic-bezier(.45,0,.55,1) 1.6s infinite; }
+    @keyframes comet { 0% { left: 0; opacity: 0; transform: translate(-50%,-50%) scale(.6); } 12% { opacity: 1; transform: translate(-50%,-50%) scale(1); } 88% { opacity: 1; } 100% { left: 100%; opacity: 0; transform: translate(-50%,-50%) scale(.6); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .logo-track { animation: none; }
+      .logo-marquee { overflow-x: auto; }
+      .slide-cta-fill, .slide-cta-knob { transition: none; }
+      .slide-cta-knob svg { animation: none; }
+      .steps-flow .step-card, .steps-flow .step-badge { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .steps-flow.in-view .step-card > div, .steps-flow.in-view .step-badge { animation: none !important; }
+      .steps-line-fill { transform: scaleX(1) !important; transition: none !important; }
+      .steps-comet { display: none !important; }
+    }
+  </style>
+
+  <!-- Mark JS as available so reveal styles only apply with JS on -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Alpine.js — sticky header, dropdowns, mobile menu, FAQ accordion -->
+  <!-- Collapse plugin MUST be loaded BEFORE Alpine core (both deferred, so they run in document order) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+  <!-- ============================================================
+       STRUCTURED DATA (JSON-LD) — Organization, WebSite,
+       SoftwareApplication, FAQPage
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://freehrsoftware.in/#organization",
+        "name": "Free HR Software by factoHR",
+        "url": "https://freehrsoftware.in/",
+        "description": "Free HR software for small teams in India. Manage employee data, generate letters and run payslips. Free for up to 20 employees, no credit card.",
+        "parentOrganization": { "@type": "Organization", "name": "factoHR" },
+        "logo": "https://freehrsoftware.in/assets/apple-touch-icon.png",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "20-21, Pranav Complex, Kanaiya Chowk, Raiya Road",
+          "addressLocality": "Rajkot",
+          "addressRegion": "Gujarat",
+          "postalCode": "360007",
+          "addressCountry": "IN"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-78200-03100",
+          "contactType": "sales",
+          "email": "sales@factohr.com",
+          "areaServed": "IN",
+          "availableLanguage": ["en", "hi"]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://freehrsoftware.in/#website",
+        "url": "https://freehrsoftware.in/",
+        "name": "Free HR Software by factoHR",
+        "publisher": { "@id": "https://freehrsoftware.in/#organization" },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Free HR Software by factoHR",
+        "operatingSystem": "Web",
+        "applicationCategory": "BusinessApplication",
+        "description": "Free HRIS to manage employee data, generate letters and payslips for up to 20 employees.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "INR",
+          "description": "Free for up to 20 employees. No credit card required."
+        },
+        "featureList": [
+          "Employee data management",
+          "Offer, experience and relieving letter generation",
+          "India-ready payslip generation"
+        ],
+        "publisher": { "@id": "https://freehrsoftware.in/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Free HR Software by factoHR really free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, and it stays free. Teams of up to 20 employees pay nothing, with no credit card and no trial period. You get full use of employee records, letter generation, and payslips at no cost." }
+          },
+          {
+            "@type": "Question",
+            "name": "How many employees can I add for free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Up to 20, which covers most small teams comfortably. When you grow past that, you move to a paid factoHR plan and keep everything you've already built." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my employee data secure?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your records sit on factoHR's infrastructure, the same secure platform 3,500 businesses already rely on. Access is controlled, and your data always belongs to you." }
+          },
+          {
+            "@type": "Question",
+            "name": "What's the difference between this and factoHR?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Free HR Software by factoHR is the free plan for small teams, focused on three things done well: employee data, letters, and payslips. factoHR is the complete platform, adding automated payroll, attendance, leave, compliance, performance, and more as your business scales." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I generate payslips without signing up?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. The free Payslip Generator needs no login at all. Enter the details and download the PDF. Signing up simply lets you save your employee records and run payslips for the whole team at once." }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when I cross 20 employees?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You upgrade to a paid factoHR plan, and everything you've added comes with you. There's no migration to manage. You unlock payroll, attendance, compliance, and the rest, exactly when your team needs them." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/assets/related-links.css?v=1" />
+</head>
+
+<body class="antialiased">
+
+  <!-- Skip link for keyboard / screen-reader users -->
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-primary focus:px-4 focus:py-2 focus:text-white focus:shadow-lg">Skip to content</a>
+
+  <!-- ============================================================
+       HEADER  (Keka-style sticky nav, shadow on scroll)
+       Template-part candidate: header.php
+       ============================================================ -->
+  <header
+    x-data="{ scrolled: false, mobileOpen: false, mobileResources: false }"
+    @scroll.window="scrolled = (window.pageYOffset || document.documentElement.scrollTop) > 8"
+    class="fixed inset-x-0 top-0 z-50 pt-2 transition-all duration-300 sm:pt-3">
+
+    <nav class="container-x" aria-label="Primary">
+      <div :class="scrolled ? 'border-slate-200/80 bg-white/90 shadow-card' : 'border-slate-200/60 bg-white/70 shadow-soft'"
+           class="flex h-[4.75rem] items-center justify-between rounded-2xl border px-4 backdrop-blur-xl transition-all duration-300 lg:h-[5.25rem] lg:px-6">
+
+        <!-- Logo -->
+        <a href="#top" class="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40" aria-label="Free HR Software by factoHR home">
+          <svg class="h-11 w-11 shrink-0 sm:h-12 sm:w-12" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#3B82F6"/><circle cx="24" cy="14.5" r="4.4" fill="#fff"/><path d="M10.8 19.4C14.8 22.1 19.2 23.4 24 23.4S33.2 22.1 37.2 19.4C35.1 24.4 31.6 27 27.6 27.8L25.3 38.6C25 40 23 40 22.7 38.6L20.4 27.8C16.4 27 12.9 24.4 10.8 19.4Z" fill="#fff"/></svg>
+          <span class="flex flex-col leading-none">
+            <span class="text-[1.5rem] font-extrabold leading-none tracking-tight text-heading sm:text-[1.7rem]">factoHR</span>
+            <span class="mt-1 text-[0.72rem] font-semibold leading-none text-slate-500 sm:text-[0.8rem]">Free HR Software</span>
+          </span>
+        </a>
+
+        <!-- Desktop nav -->
+        <div class="hidden items-center gap-1 lg:flex">
+          <!-- Resources dropdown (animated) -->
+          <div class="relative" x-data="{ open: false }" @mouseenter="open = true" @mouseleave="open = false" @click.outside="open = false" @keydown.escape.window="open = false" @focusout="if (!$el.contains($event.relatedTarget)) open = false">
+            <button type="button"
+                    @click="open = !open"
+                    :aria-expanded="open.toString()"
+                    aria-controls="resources-menu"
+                    aria-haspopup="true"
+                    class="nav-link">
+              Resources
+              <svg class="h-4 w-4 transition-transform duration-200" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+            </button>
+
+            <div id="resources-menu" x-show="open" x-cloak
+                 x-transition:enter="transition ease-out duration-200"
+                 x-transition:enter-start="opacity-0 translate-y-2"
+                 x-transition:enter-end="opacity-100 translate-y-0"
+                 x-transition:leave="transition ease-in duration-150"
+                 x-transition:leave-start="opacity-100 translate-y-0"
+                 x-transition:leave-end="opacity-0 translate-y-2"
+                 class="absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 pt-3">
+              <div class="overflow-hidden rounded-lg border border-slate-200 bg-white p-2 shadow-card">
+                <a href="/free-tools/" class="menu-item">
+                  <span class="feature-icon !h-9 !w-9"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+                  <span><span class="block text-sm font-semibold text-heading">Free Tools</span><span class="block text-xs text-body">Payslips &amp; HR letters, free</span></span>
+                </a>
+                <a href="/blog/" class="menu-item">
+                  <span class="feature-icon !h-9 !w-9"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h13a1 1 0 0 1 1 1v13a2 2 0 0 0 2-2V8M4 5a1 1 0 0 0-1 1v12a2 2 0 0 0 2 2h12M7 8h7M7 12h7M7 16h4" stroke-linejoin="round"/></svg></span>
+                  <span><span class="block text-sm font-semibold text-heading">Blog</span><span class="block text-xs text-body">Guides for small HR teams</span></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a href="/about-us/" class="nav-link">About Us</a>
+          <a href="#contact" class="nav-link">Contact Us</a>
+        </div>
+
+        <!-- Desktop CTA -->
+        <div class="hidden items-center gap-3 lg:flex">
+          <a href="https://go.factohr.com/" class="btn-primary !rounded-full !px-5 !py-2.5 !text-[15px]">Start Free <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg></a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button type="button" @click="mobileOpen = !mobileOpen" :aria-expanded="mobileOpen.toString()" aria-controls="mobile-menu"
+                class="inline-flex h-11 w-11 items-center justify-center rounded-lg text-heading ring-1 ring-slate-200 transition hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 lg:hidden">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg x-show="!mobileOpen" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg x-show="mobileOpen" x-cloak class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu panel -->
+    <div id="mobile-menu" x-show="mobileOpen" x-cloak
+         x-transition:enter="transition ease-out duration-200"
+         x-transition:enter-start="opacity-0 -translate-y-2"
+         x-transition:enter-end="opacity-100 translate-y-0"
+         class="border-t border-slate-200 bg-white/95 backdrop-blur-xl lg:hidden">
+      <div class="container-x space-y-1 py-4">
+        <button type="button" @click="mobileResources = !mobileResources" :aria-expanded="mobileResources.toString()" aria-controls="mobile-resources"
+                class="flex w-full items-center justify-between rounded-lg px-3 py-3 text-base font-medium text-heading hover:bg-surface">
+          Resources
+          <svg class="h-5 w-5 transition-transform" :class="mobileResources && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+        </button>
+        <div id="mobile-resources" x-show="mobileResources" x-collapse x-cloak class="space-y-1 pl-3">
+          <a href="/free-tools/" @click="mobileOpen=false" class="block rounded-lg px-3 py-2.5 text-[15px] text-body hover:bg-surface hover:text-primary">Free Tools</a>
+          <a href="/blog/" @click="mobileOpen=false" class="block rounded-lg px-3 py-2.5 text-[15px] text-body hover:bg-surface hover:text-primary">Blog</a>
+        </div>
+
+        <a href="/about-us/" @click="mobileOpen=false" class="block rounded-lg px-3 py-3 text-base font-medium text-heading hover:bg-surface">About Us</a>
+        <a href="#contact" @click="mobileOpen=false" class="block rounded-lg px-3 py-3 text-base font-medium text-heading hover:bg-surface">Contact Us</a>
+        <a href="https://go.factohr.com/" class="btn-primary mt-2 w-full">Start Free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="relative overflow-hidden bg-white pt-28 sm:pt-32 lg:pt-32" aria-labelledby="hero-title">
+      <!-- decorative blue blob + dotted accent (right) -->
+      <!-- decorative: rich blue panel behind dashboard (stops above logo strip) -->
+      <div class="pointer-events-none absolute inset-0 z-0 hidden overflow-hidden lg:block" aria-hidden="true">
+        <div class="absolute right-[-7rem] -top-16 bottom-[260px] w-[800px] overflow-hidden rounded-[64px] bg-gradient-to-br from-[#5B9BF5] via-[#2F6BE8] to-[#163C9E] shadow-[0_50px_120px_-40px_rgba(37,99,235,0.55)]">
+          <div class="absolute -left-24 -top-24 h-[28rem] w-[28rem] rounded-full bg-white/20 blur-3xl"></div>
+          <div class="absolute -bottom-28 -right-12 h-[26rem] w-[26rem] rounded-full bg-[#0B2E7A]/55 blur-3xl"></div>
+          <div class="absolute inset-0 opacity-[0.12]" style="background-image: linear-gradient(rgba(255,255,255,.6) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.6) 1px, transparent 1px); background-size: 46px 46px;"></div>
+          <div class="absolute inset-x-0 top-0 h-1/3 bg-gradient-to-b from-white/15 to-transparent"></div>
+        </div>
+        <div class="absolute right-24 top-16 h-20 w-28" style="background-image: radial-gradient(rgba(255,255,255,.55) 1.5px, transparent 1.5px); background-size: 16px 16px;"></div>
+      </div>
+      <div class="container-x relative z-10 pb-12 lg:pb-16">
+        <div class="grid items-center gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-10">
+
+          <!-- Left: copy + interactive CTA -->
+          <div class="reveal max-w-xl">
+            <h1 id="hero-title" class="text-4xl font-extrabold leading-[1.1] text-heading sm:text-5xl lg:text-[3.5rem]">
+              Forever-Free HR Software for Indian Businesses
+            </h1>
+
+            <p class="mt-5 text-lg leading-relaxed text-body">
+              Got a small team? You don't need heavy HR software. Keep employee records, send letters, and run payslips for free with factoHR's free plan.
+            </p>
+
+            <!-- Primary conversion actions -->
+            <div class="mt-8 max-w-xl">
+              <div class="max-w-md">
+                <a href="https://go.factohr.com/" class="slide-cta group" aria-label="Get started free - opens your free HR workspace at go.factohr.com">
+                  <span class="slide-cta-fill" aria-hidden="true"></span>
+                  <span class="slide-cta-label">Slide to get started - it's free</span>
+                  <span class="slide-cta-knob" aria-hidden="true">
+                    <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h13M13 6l6 6-6 6"/></svg>
+                  </span>
+                </a>
+                <a href="#features" class="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-primary underline-offset-4 transition hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40">
+                  See what's included
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+
+              <div class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a href="https://www.g2.com/products/factohr/reviews" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5" aria-label="4.9 rating on G2">
+                  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FF492C] text-[11px] font-extrabold text-white">G2</span>
+                  <span>
+                    <span class="flex gap-0.5 text-amber-400">
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </span>
+                    <span class="mt-0.5 block text-sm font-semibold text-heading">4.9 rating on G2</span>
+                  </span>
+                </a>
+                <span class="hidden h-10 w-px bg-slate-200 sm:block" aria-hidden="true"></span>
+                <a href="https://www.capterra.com/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5" aria-label="5 rating on Capterra">
+                  <span class="shrink-0" aria-hidden="true"><svg class="h-8 w-8" viewBox="0 0 32 32"><polygon points="2,27 16,5 16,27" fill="#FF9D28"/><polygon points="16,5 30,27 16,27" fill="#044D80"/><polygon points="16,13 23,27 16,27" fill="#68C5ED"/><polygon points="9.5,27 16,16 16,27" fill="#E54747"/></svg></span>
+                  <span>
+                    <span class="flex gap-0.5 text-amber-400">
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </span>
+                    <span class="mt-0.5 block text-sm font-semibold text-heading">5 rating on Capterra</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: dashboard screenshot placeholder (SVG) -->
+          <div class="reveal relative" style="--rd:120ms">
+            <figure class="hero-float relative mx-auto w-full max-w-2xl lg:-mr-10 lg:max-w-none">
+              <img src="/assets/hero-dashboard.png?v=1" alt="Free HR Software by factoHR: employee profile screen with records, joining details and documents." class="block w-full rounded-2xl border border-slate-200 shadow-[0_40px_90px_-35px_rgba(37,99,235,0.5)] ring-1 ring-slate-900/5" width="1920" height="953" decoding="async" />
+            </figure>
+          </div>
+        </div>
+
+        <!-- Trusted-by social proof: section H2 + auto-scrolling logo train -->
+        <div class="reveal mt-20 sm:mt-28">
+          <h2 class="mx-auto mb-8 max-w-none px-2 text-center text-lg font-bold leading-snug text-heading sm:text-xl lg:whitespace-nowrap lg:text-[1.625rem]">
+            Built by factoHR, the HR and payroll platform trusted by 1.5+ million employees across India.
+          </h2>
+          <div class="rounded-lg border border-slate-200 bg-surface py-7">
+            <div class="logo-marquee w-full overflow-hidden" style="--marquee-duration: 42s" aria-label="Organizations using factoHR">
+              <ul class="logo-track flex w-max list-none items-center">
+                <!-- Set 1 -->
+                <li class="px-8 sm:px-10"><img src="/assets/logos/wipro.webp" alt="Wipro" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/siemens.webp" alt="Siemens" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/mercedes-benz.webp" alt="Mercedes-Benz" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/titan-company.webp" alt="Titan" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/bajaj.webp" alt="Bajaj" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/hitachi.webp" alt="Hitachi" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/bluedart.webp" alt="Blue Dart" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/asics.webp" alt="ASICS" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/murugappa.webp" alt="Murugappa" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/tata-steel-bsl.webp" alt="Tata Steel BSL" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/brakes-india-private-limited.webp" alt="Brakes India" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10"><img src="/assets/logos/tvs-sundaram-clayton.webp" alt="TVS Sundaram Clayton" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <!-- Set 2 (duplicate for seamless loop, hidden from screen readers) -->
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/wipro.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/siemens.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/mercedes-benz.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/titan-company.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/bajaj.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/hitachi.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/bluedart.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/asics.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/murugappa.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/tata-steel-bsl.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/brakes-india-private-limited.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+                <li class="px-8 sm:px-10" aria-hidden="true"><img src="/assets/logos/tvs-sundaram-clayton.webp" alt="" class="h-8 w-auto max-w-[120px] object-contain transition duration-300 hover:scale-105 sm:h-9" decoding="async" /></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FEATURES — "Everything a small team needs..."
+         ============================================================ -->
+    <section id="features" class="section-pad relative overflow-hidden bg-gradient-to-b from-blue-50/60 via-white to-blue-50/40" aria-labelledby="features-title">
+      <!-- floating 3D accents -->
+      <div class="pointer-events-none absolute inset-x-0 bottom-10 hidden lg:block" aria-hidden="true">
+        <div class="absolute left-6 xl:left-12 drop-shadow-[0_18px_24px_rgba(37,99,235,0.25)]">
+          <svg class="h-20 w-20 -rotate-12" viewBox="0 0 64 64" fill="none"><rect x="14" y="28" width="36" height="26" rx="6" fill="#2563EB"/><rect x="14" y="28" width="36" height="26" rx="6" fill="url(#lockg)"/><path d="M22 28v-6a10 10 0 0 1 20 0v6" stroke="#1D4ED8" stroke-width="5" fill="none"/><circle cx="32" cy="40" r="4" fill="#fff"/><rect x="30" y="40" width="4" height="8" rx="2" fill="#fff"/><defs><linearGradient id="lockg" x1="14" y1="28" x2="50" y2="54"><stop stop-color="#60A5FA"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs></svg>
+        </div>
+        <div class="absolute right-6 xl:right-12 drop-shadow-[0_18px_24px_rgba(37,99,235,0.25)]">
+          <svg class="h-24 w-24 rotate-6" viewBox="0 0 64 64" fill="none"><rect x="12" y="34" width="10" height="20" rx="3" fill="#93C5FD"/><rect x="27" y="22" width="10" height="32" rx="3" fill="#3B82F6"/><rect x="42" y="12" width="10" height="42" rx="3" fill="#2563EB"/></svg>
+        </div>
+      </div>
+
+      <div class="container-x relative">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <h2 id="features-title" class="text-3xl font-extrabold text-heading sm:text-4xl lg:text-[2.75rem]">The free cloud-based HRMS software in India built for teams starting lean</h2>
+          <p class="mt-4 text-lg leading-relaxed text-body">Keep employee records, letters, and payslips in one simple workspace, so everyday HR work does not slow you down.</p>
+        </div>
+
+        <div class="mt-14">
+          <div class="relative mx-auto max-w-5xl overflow-hidden px-2" data-benefits>
+            <div class="bstage h-[400px] sm:h-[450px] lg:h-[490px]">
+
+          <!-- Feature 1 — Employee data -->
+          <article class="bslide group flex flex-col rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-card" data-bslide style="--rd:0ms">
+            <img src="/assets/feature-employee.png?v=1" alt="factoHR Employee Master: employee records and profiles in one place." class="block w-full rounded-xl border border-slate-200 shadow-lg" decoding="async" />
+            <div class="mt-6">
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-primary ring-1 ring-blue-100 transition-colors duration-300 group-hover:bg-primary group-hover:text-white group-hover:ring-primary"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></span>
+                <h3 class="text-xl font-bold text-heading">Employee data</h3>
+              </div>
+              <p class="mt-3 leading-relaxed text-body">Keep employee records, salary details, documents, and work history organized in one secure place.</p>
+              <span class="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue-50 px-3.5 py-2 text-sm font-semibold text-primary ring-1 ring-inset ring-blue-100">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3zM9.5 12l1.8 1.8L15 10"/></svg>
+                Secure employee records
+              </span>
+            </div>
+          </article>
+
+          <!-- Feature 2 — Letter generation -->
+          <article class="bslide group flex flex-col rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-card" data-bslide style="--rd:120ms">
+            <img src="/assets/feature-letters.png?v=1" alt="factoHR letters: generated offer, joining and other HR letters." class="block w-full rounded-xl border border-slate-200 shadow-lg" decoding="async" />
+            <div class="mt-6">
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-primary ring-1 ring-blue-100 transition-colors duration-300 group-hover:bg-primary group-hover:text-white group-hover:ring-primary"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4h7l4 4v12H7zM14 4v4h4M10 13h5M10 16h5"/></svg></span>
+                <h3 class="text-xl font-bold text-heading">Letter generation</h3>
+              </div>
+              <p class="mt-3 leading-relaxed text-body">Create offer letters, experience letters, and relieving letters from ready-to-use templates.</p>
+              <span class="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue-50 px-3.5 py-2 text-sm font-semibold text-primary ring-1 ring-inset ring-blue-100">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4h7l4 4v12H7zM14 4v4h4M10 13h5M10 16h5"/></svg>
+                Ready-to-use HR letters
+              </span>
+            </div>
+          </article>
+
+          <!-- Feature 3 — Payslip generation -->
+          <article class="bslide group flex flex-col rounded-2xl border-2 border-slate-200 bg-white p-4 shadow-card" data-bslide style="--rd:240ms">
+            <img src="/assets/feature-payslip.png?v=1" alt="factoHR payslip generator: monthly payslips with earnings and deductions." class="block w-full rounded-xl border border-slate-200 shadow-lg" decoding="async" />
+            <div class="mt-6">
+              <div class="flex items-center gap-3">
+                <span class="flex h-11 w-11 items-center justify-center rounded-xl bg-blue-50 text-primary ring-1 ring-blue-100 transition-colors duration-300 group-hover:bg-primary group-hover:text-white group-hover:ring-primary"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8zM16 12h2"/></svg></span>
+                <h3 class="text-xl font-bold text-heading">Payslip generation</h3>
+              </div>
+              <p class="mt-3 leading-relaxed text-body">Generate professional India-ready payslips with earnings, deductions, and net pay details.</p>
+              <span class="mt-4 inline-flex items-center gap-2 rounded-lg bg-blue-50 px-3.5 py-2 text-sm font-semibold text-primary ring-1 ring-inset ring-blue-100">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" stroke-linejoin="round" d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+                India-ready payslips
+              </span>
+            </div>
+          </article>
+
+            </div>
+
+            <div class="mt-7 flex items-center justify-center gap-4">
+              <button type="button" data-bprev class="benav" aria-label="Previous benefit"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 6l-6 6 6 6"/></svg></button>
+              <div class="flex items-center gap-2" data-bdots></div>
+              <button type="button" data-bnext class="benav" aria-label="Next benefit"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6l6 6-6 6"/></svg></button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FREE TOOLS — "Free tools, no signup needed"
+         (alternating light background)
+         ============================================================ -->
+    <section class="section-pad bg-white" aria-labelledby="tools-title">
+      <div class="container-x">
+        <div x-data="{ tab: 1, timer: null, play() { if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; this.stop(); this.timer = setInterval(() => { this.tab = this.tab % 3 + 1; }, 3500); }, stop() { clearInterval(this.timer); this.timer = null; } }" x-init="play()" @mouseenter="stop()" @mouseleave="play()" @touchstart="stop()" @focusin="stop()">
+
+          <div class="reveal mx-auto max-w-3xl text-center">
+            <span class="inline-flex items-center gap-2 rounded-full bg-blue-50 px-4 py-1.5 text-sm font-semibold text-primary ring-1 ring-inset ring-blue-100">
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12v9H4v-9M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+              Free HR tools
+            </span>
+            <h2 id="tools-title" class="mt-5 text-3xl font-extrabold leading-[1.1] text-heading sm:text-4xl lg:text-[2.75rem]">Use essential HR tools without signing up</h2>
+            <p class="mt-4 text-lg leading-relaxed text-slate-500">Create payslips and employee letters instantly. No account needed for these free tools.</p>
+          </div>
+
+          <div class="reveal mt-8 flex justify-center">
+            <div class="flex max-w-full gap-1.5 overflow-x-auto rounded-full border border-blue-100 bg-white p-1.5 shadow-soft">
+              <button type="button" @click="tab = 1" :class="tab === 1 ? 'bg-primary text-white shadow-soft' : 'text-heading hover:bg-blue-50'" class="whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold transition">Payslip Generator</button>
+              <button type="button" @click="tab = 2" :class="tab === 2 ? 'bg-primary text-white shadow-soft' : 'text-heading hover:bg-blue-50'" class="whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold transition">Offer Letter Generator</button>
+              <button type="button" @click="tab = 3" :class="tab === 3 ? 'bg-primary text-white shadow-soft' : 'text-heading hover:bg-blue-50'" class="whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-semibold transition">Experience Letter Generator</button>
+            </div>
+          </div>
+
+          <div x-cloak class="mt-8 grid">
+          <div class="col-start-1 row-start-1 transition-opacity duration-300 ease-out" :class="tab === 1 ? 'opacity-100' : 'pointer-events-none opacity-0'" :aria-hidden="tab !== 1">
+            <div class="rounded-[24px] border border-blue-100 bg-gradient-to-br from-blue-50/60 to-white p-6 shadow-soft sm:p-10">
+              <div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+                <div>
+                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary ring-1 ring-blue-100"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 3h12a1 1 0 0 1 1 1v17l-2.5-1.6L14 21l-2-1.6L10 21l-2.5-1.6L5 21V4a1 1 0 0 1 1-1zM9 8h6M9 12h6"/></svg></span>
+                  <h3 class="mt-5 text-2xl font-bold text-heading sm:text-[1.7rem]">Payslip Generator</h3>
+                  <p class="mt-3 text-lg leading-relaxed text-slate-500">Create a salary slip and download it as a PDF.</p>
+                  <a href="/payslip-generator/" class="group mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-primary">Try it free <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                <div><div class="relative overflow-hidden rounded-[20px] border border-blue-100 bg-white shadow-soft">
+                  <span class="absolute right-4 top-4 z-10 rounded-full bg-blue-50 px-3 py-1 text-[11px] font-semibold text-primary ring-1 ring-inset ring-blue-100">Payslip Preview</span>
+                  <img src="/assets/preview-payslip.png?v=1" alt="factoHR Payslip Generator: employee pay summary with earnings, deductions and net pay." class="block w-full" width="1920" height="953" decoding="async" />
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-start-1 row-start-1 transition-opacity duration-300 ease-out" :class="tab === 2 ? 'opacity-100' : 'pointer-events-none opacity-0'" :aria-hidden="tab !== 2">
+            <div class="rounded-[24px] border border-blue-100 bg-gradient-to-br from-blue-50/60 to-white p-6 shadow-soft sm:p-10">
+              <div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+                <div>
+                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary ring-1 ring-blue-100"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4h7l4 4v12H7zM14 4v4h4M10 13h5M10 16h5"/></svg></span>
+                  <h3 class="mt-5 text-2xl font-bold text-heading sm:text-[1.7rem]">Offer Letter Generator</h3>
+                  <p class="mt-3 text-lg leading-relaxed text-slate-500">Prepare a professional offer letter in minutes.</p>
+                  <a href="/offer-letter-generator/" class="group mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-primary">Try it free <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                <div><div class="relative overflow-hidden rounded-[20px] border border-blue-100 bg-white shadow-soft">
+                  <span class="absolute right-4 top-4 z-10 rounded-full bg-blue-50 px-3 py-1 text-[11px] font-semibold text-primary ring-1 ring-inset ring-blue-100">Offer Letter Preview</span>
+                  <img src="/assets/preview-offer.png?v=1" alt="factoHR letter generator: create a new offer letter with type and details." class="block w-full" width="1920" height="953" decoding="async" />
+                </div></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-start-1 row-start-1 transition-opacity duration-300 ease-out" :class="tab === 3 ? 'opacity-100' : 'pointer-events-none opacity-0'" :aria-hidden="tab !== 3">
+            <div class="rounded-[24px] border border-blue-100 bg-gradient-to-br from-blue-50/60 to-white p-6 shadow-soft sm:p-10">
+              <div class="grid items-center gap-8 lg:grid-cols-2 lg:gap-12">
+                <div>
+                  <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary ring-1 ring-blue-100"><svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9zM8.5 11.5L7 21l5-3 5 3-1.5-9.5"/></svg></span>
+                  <h3 class="mt-5 text-2xl font-bold text-heading sm:text-[1.7rem]">Experience Letter Generator</h3>
+                  <p class="mt-3 text-lg leading-relaxed text-slate-500">Generate a work experience letter quickly.</p>
+                  <a href="/experience-letter-generator/" class="group mt-6 inline-flex items-center gap-1.5 text-sm font-bold text-primary">Try it free <svg class="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                </div>
+                <div><div class="relative overflow-hidden rounded-[20px] border border-blue-100 bg-white shadow-soft">
+                  <span class="absolute right-4 top-4 z-10 rounded-full bg-blue-50 px-3 py-1 text-[11px] font-semibold text-primary ring-1 ring-inset ring-blue-100">Experience Letter Preview</span>
+                  <img src="/assets/preview-experience.png?v=1" alt="factoHR letters list: generated experience and HR letters for employees." class="block w-full" width="1920" height="953" decoding="async" />
+                </div></div>
+              </div>
+            </div>
+          </div>
+          </div>
+
+          <div class="reveal mt-6 rounded-2xl bg-blue-50/70 px-4 py-4 ring-1 ring-inset ring-blue-100">
+            <div class="grid grid-cols-1 divide-y divide-blue-100 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+              <div class="flex items-center justify-center gap-2.5 py-2.5 text-sm font-semibold text-heading sm:py-1"><svg class="h-5 w-5 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3zM9.5 12l1.8 1.8L15 10"/></svg>No login required</div>
+              <div class="flex items-center justify-center gap-2.5 py-2.5 text-sm font-semibold text-heading sm:py-1"><svg class="h-5 w-5 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 12v9H4v-9M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>Free to use</div>
+              <div class="flex items-center justify-center gap-2.5 py-2.5 text-sm font-semibold text-heading sm:py-1"><svg class="h-5 w-5 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 4h7l4 4v12H7V4zM14 4v4h4M12 11v5m0 0l-2-2m2 2l2-2"/></svg>Download-ready documents</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOW IS IT FREE? + About
+         ============================================================ -->
+    <section id="about" class="section-pad bg-white" aria-labelledby="free-title">
+      <div class="container-x">
+        <div class="reveal relative overflow-hidden rounded-[32px] bg-gradient-to-br from-white via-white to-blue-50/50 px-6 py-10 shadow-[0_40px_100px_-50px_rgba(37,99,235,0.35)] sm:px-10 sm:py-12 lg:px-10 lg:py-14">
+          <!-- soft blue glow behind the GIF -->
+          <div class="pointer-events-none absolute right-0 top-1/2 hidden h-[460px] w-[460px] -translate-y-1/2 translate-x-1/4 rounded-full bg-primary/15 blur-3xl lg:block" aria-hidden="true"></div>
+
+          <div class="relative grid items-center gap-10 lg:grid-cols-[0.62fr_1.38fr] lg:gap-10">
+
+            <!-- LEFT COLUMN -->
+            <div>
+              <span class="inline-flex items-center gap-2 rounded-full bg-blue-50 px-4 py-1.5 text-sm font-semibold text-primary ring-1 ring-inset ring-blue-100">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5 9-11"/></svg>
+                How it works
+              </span>
+              <h2 id="free-title" class="mt-5 text-3xl font-extrabold leading-[1.1] text-heading sm:text-4xl lg:text-[2.75rem]">Use <span class="text-primary">free</span> HR software in 3 simple steps</h2>
+              <p class="mt-4 max-w-md text-lg leading-relaxed text-slate-500">Create your workspace, add your team, and start managing basic HR work at no cost. When your needs grow, you can move to factoHR's full HRMS anytime.</p>
+
+              <hr class="my-8 border-slate-100" />
+
+              <p class="text-base font-bold text-heading">Get started for free</p>
+
+              <ol class="mt-6 space-y-0">
+                <li class="relative flex gap-4 pb-7">
+                  <span class="absolute left-[15px] top-9 bottom-0 border-l-2 border-dotted border-blue-200" aria-hidden="true"></span>
+                  <span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white shadow-sm">1</span>
+                  <div class="pt-0.5">
+                    <p class="font-bold text-heading">Sign up free</p>
+                    <p class="mt-0.5 text-sm text-slate-500">Create your HR workspace.</p>
+                  </div>
+                </li>
+                <li class="relative flex gap-4 pb-7">
+                  <span class="absolute left-[15px] top-9 bottom-0 border-l-2 border-dotted border-blue-200" aria-hidden="true"></span>
+                  <span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white shadow-sm">2</span>
+                  <div class="pt-0.5">
+                    <p class="font-bold text-heading">Add your team</p>
+                    <p class="mt-0.5 text-sm text-slate-500">Save employee details.</p>
+                  </div>
+                </li>
+                <li class="relative flex gap-4">
+                  <span class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white shadow-sm">3</span>
+                  <div class="pt-0.5">
+                    <p class="font-bold text-heading">Start using it</p>
+                    <p class="mt-0.5 text-sm text-slate-500">Create letters and payslips.</p>
+                  </div>
+                </li>
+              </ol>
+
+              <a href="https://go.factohr.com/" class="btn-primary group mt-9 !px-7 !py-3.5 !text-base shadow-[0_14px_30px_-10px_rgba(37,99,235,0.6)]" aria-label="Get started free - opens your free HR workspace at go.factohr.com">
+                Get started free
+                <svg class="h-5 w-5 transition group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m0 0l-6-6m6 6l-6 6"/></svg>
+              </a>
+            </div>
+
+            <!-- RIGHT COLUMN — product demo video -->
+            <div class="relative lg:-mr-6">
+              <div id="product-gif" class="relative overflow-hidden rounded-[20px] shadow-[0_30px_70px_-30px_rgba(37,99,235,0.4)]">
+                <video class="block w-full" autoplay loop muted playsinline preload="metadata" poster="/assets/free-hr-3-steps-poster.jpg" aria-label="Free HR software demo: sign up free, add your team, and start using it.">
+                  <source src="/assets/free-hr-3-steps.webm" type="video/webm" />
+                  <source src="/assets/free-hr-3-steps.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         UPGRADE / COMPARISON — "Need full payroll..."
+         ============================================================ -->
+    <section class="section-pad bg-white" aria-labelledby="upgrade-title">
+      <div class="container-x">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-1.5 text-sm font-bold text-primary ring-1 ring-inset ring-primary/15"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21c0-9 5.5-15 14-15 0 8.5-6 14-14 15z"/><path d="M5.5 20.5c2.4-4.4 5.8-7.4 9.5-9.3"/></svg>Built to grow with you</span>
+          <h2 id="upgrade-title" class="mt-5 font-display text-3xl font-extrabold leading-tight text-heading sm:text-4xl lg:text-5xl">When your HR needs grow, <span class="text-primary">factoHR</span> grows with you</h2>
+        </div>
+
+        <!-- Growth journey -->
+        <div class="reveal mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row sm:gap-3 lg:gap-7">
+          <div class="flex flex-col items-center gap-3 text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-blue-50 text-primary ring-1 ring-inset ring-blue-100"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8S11 3 8 3a2.5 2.5 0 0 0 0 5zM12 8s1-5 4-5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+            <span class="font-display text-base font-extrabold text-heading">Start Free</span>
+          </div>
+          <svg class="hidden h-6 w-20 text-primary/40 sm:block lg:w-28" viewBox="0 0 112 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-dasharray="6 7" d="M2 12h100"/><path d="M96 6l8 6-8 6"/></svg>
+          <span class="h-6 w-px bg-primary/20 sm:hidden" aria-hidden="true"></span>
+          <div class="flex flex-col items-center gap-3 text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-blue-50 text-primary ring-1 ring-inset ring-blue-100"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21a6 6 0 0 1 12 0M17 13a4.5 4.5 0 0 1 4 6.7"/></svg></span>
+            <span class="font-display text-base font-extrabold text-heading">Growing Team</span>
+          </div>
+          <svg class="hidden h-6 w-20 text-primary/40 sm:block lg:w-28" viewBox="0 0 112 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-dasharray="6 7" d="M2 12h100"/><path d="M96 6l8 6-8 6"/></svg>
+          <span class="h-6 w-px bg-primary/20 sm:hidden" aria-hidden="true"></span>
+          <div class="flex flex-col items-center gap-3 text-center">
+            <span class="flex h-16 w-16 items-center justify-center rounded-full bg-blue-50 text-primary ring-1 ring-inset ring-blue-100"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.6 1.6-2 5-2 5s3.4-.4 5-2M9.5 16.5C8 12 11 6.5 16 4c2.6-1.3 4 .1 2.7 2.7C16.2 12 11.5 15 8 13.5M14 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg></span>
+            <span class="font-display text-base font-extrabold text-heading">factoHR</span>
+          </div>
+        </div>
+
+        <!-- Comparison: Free HR Software vs factoHR -->
+        <div class="mt-12 grid items-stretch gap-6 lg:grid-cols-2">
+          <div class="reveal flex h-full flex-col rounded-[24px] border border-blue-100 bg-gradient-to-b from-blue-50/40 to-white p-6 shadow-soft sm:p-8">
+            <div class="flex items-center gap-3">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-white shadow-soft"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8S11 3 8 3a2.5 2.5 0 0 0 0 5zM12 8s1-5 4-5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+              <div><h3 class="font-display text-xl font-extrabold text-heading">Free HR Software</h3><span class="mt-1.5 block h-1 w-10 rounded-full bg-primary"></span></div>
+            </div>
+            <div class="mt-7 grid items-center gap-6 sm:grid-cols-[1fr_auto]">
+              <ul class="space-y-4">
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Employee Records</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>HR Letters</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Payslips</li>
+              </ul>
+              <div class="w-full rounded-2xl border border-blue-100 bg-white p-3.5 shadow-soft sm:w-48">
+                <span class="block h-1.5 w-8 rounded-full bg-slate-200"></span>
+                <div class="mt-3.5 space-y-3">
+                  <div class="flex items-center gap-2.5"><span class="h-7 w-7 shrink-0 rounded-full bg-blue-100"></span><span class="h-2 flex-1 rounded-full bg-slate-100"></span><span class="h-2 w-4 rounded-full bg-slate-100"></span></div>
+                  <div class="flex items-center gap-2.5"><span class="h-7 w-7 shrink-0 rounded-full bg-blue-100"></span><span class="h-2 flex-1 rounded-full bg-slate-100"></span><span class="h-2 w-4 rounded-full bg-slate-100"></span></div>
+                  <div class="flex items-center gap-2.5"><span class="h-7 w-7 shrink-0 rounded-full bg-blue-100"></span><span class="h-2 flex-1 rounded-full bg-slate-100"></span><span class="h-2 w-4 rounded-full bg-slate-100"></span></div>
+                </div>
+                <span class="mt-3.5 block h-1.5 w-12 rounded-full bg-slate-200"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal flex h-full flex-col rounded-[24px] border border-blue-100 bg-gradient-to-b from-blue-50/40 to-white p-6 shadow-soft sm:p-8">
+            <div class="flex items-center gap-3">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-primary text-white shadow-soft"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16M4 18l1.5-9 4 3.5L12 5l2.5 7.5 4-3.5L20 18"/></svg></span>
+              <div><h3 class="font-display text-xl font-extrabold text-heading">factoHR</h3><span class="mt-1.5 block h-1 w-10 rounded-full bg-primary"></span></div>
+            </div>
+            <div class="mt-7 grid gap-6 sm:grid-cols-[1fr_auto]">
+              <ul class="space-y-3">
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Payroll</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Attendance</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Leave Management</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Compliance</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Mobile App</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Performance</li>
+                <li class="flex items-center gap-3 text-[15px] font-semibold text-heading"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Expenses</li>
+              </ul>
+              <div class="space-y-3 sm:w-48">
+                <div class="flex items-center justify-between gap-3 rounded-xl border border-blue-100 bg-white p-3 shadow-soft"><div><p class="text-[11px] font-semibold text-slate-400">Net Pay</p><p class="text-base font-extrabold text-heading">&#8377;78,840</p></div><span class="text-primary"><svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V11M9 20V7M14 20v-6M19 20V4"/></svg></span></div>
+                <div class="flex items-center justify-between gap-3 rounded-xl border border-blue-100 bg-white p-3 shadow-soft"><div><p class="text-[11px] font-semibold text-slate-400">Attendance</p><p class="text-sm font-extrabold text-heading">96% <span class="font-semibold text-slate-400">Present</span></p></div><span class="relative h-9 w-9"><svg class="h-9 w-9 -rotate-90" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" fill="none" stroke="#DBEAFE" stroke-width="5"/><circle cx="18" cy="18" r="15" fill="none" stroke="#2563EB" stroke-width="5" stroke-dasharray="94.2" stroke-dashoffset="3.8" stroke-linecap="round"/></svg></span></div>
+                <div class="flex items-center justify-between gap-3 rounded-xl border border-blue-100 bg-white p-3 shadow-soft"><div><p class="text-[11px] font-semibold text-slate-400">Compliance</p><p class="text-sm font-extrabold text-heading">All reports</p><p class="text-[11px] font-semibold text-slate-400">Up to date</p></div><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-600"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-16 text-center">
+          <h3 class="font-display text-2xl font-extrabold text-heading sm:text-3xl">What unlocks when you <span class="text-primary">upgrade?</span></h3>
+        </div>
+        <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-7">
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-50 text-blue-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h4M9 16h3"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Payroll</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-50 text-emerald-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 9h18M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Attendance</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-violet-50 text-violet-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v2M12 22a2 2 0 0 0 2-2v-8M3.5 12a8.5 8.5 0 0 1 17 0z"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Leave</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-orange-50 text-orange-500"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3zM9.5 12l1.8 1.8L15 10"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Compliance</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-50 text-blue-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Mobile App</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-blue-50 text-blue-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16V9M13 16V6M18 16v-4"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Performance</p></div>
+          <div class="reveal group rounded-[20px] border border-slate-100 bg-white p-5 text-center shadow-soft transition duration-300 hover:-translate-y-1.5 hover:shadow-card"><span class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-50 text-emerald-600"><svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2M3 7v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6H17a2 2 0 0 0 0 4h4"/></svg></span><p class="mt-4 text-sm font-bold text-heading">Expenses</p></div>
+        </div>
+
+        <div class="reveal mt-12 overflow-hidden rounded-[24px] bg-gradient-to-br from-[#2563EB] via-[#2D5BE8] to-[#1E3A8A] p-8 shadow-card sm:p-10">
+          <div class="grid items-center gap-8 lg:grid-cols-[1fr_auto]">
+            <div class="flex items-start gap-5">
+              <span class="hidden h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white text-primary shadow-soft sm:flex"><svg class="h-8 w-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M7 19v-5M12 19V9M17 19v-3M5 11l5-5 3 3 6-6M16 3h3v3"/></svg></span>
+              <div>
+                <h3 class="font-display text-2xl font-extrabold text-white sm:text-[1.7rem]">Ready to scale your HR?</h3>
+                <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2.5">
+                  <li class="flex items-center gap-2 text-sm font-medium text-blue-50"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/20 text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>No migration</li>
+                  <li class="flex items-center gap-2 text-sm font-medium text-blue-50"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/20 text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v4h-4"/></svg></span>No data re-entry</li>
+                  <li class="flex items-center gap-2 text-sm font-medium text-blue-50"><span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white/20 text-white"><svg class="h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21a6 6 0 0 1 12 0M17 13a4.5 4.5 0 0 1 4 6.7"/></svg></span>Same employee records</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flex flex-col items-start gap-3 lg:items-end">
+              <a href="https://factohr.com/plans/" target="_blank" rel="noopener noreferrer" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-bold text-primary shadow-soft transition hover:-translate-y-0.5">See factoHR Plans <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <p class="flex items-center gap-2 text-sm font-medium text-blue-100"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3zM9.5 12l1.8 1.8L15 10"/></svg>Secure. Scalable. Built for India.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FINAL CTA — "Start managing your team the easy way"
+         ============================================================ -->
+    <section class="section-pad bg-white" aria-labelledby="cta-title">
+      <div class="container-x">
+        <div class="reveal relative rounded-2xl border border-primary/20 bg-gradient-to-br from-blue-100 via-white to-teal-100 px-6 py-8 shadow-card ring-1 ring-inset ring-white/60 sm:px-10 lg:px-12 lg:py-10">
+          <div class="pointer-events-none absolute inset-0 overflow-hidden rounded-2xl" aria-hidden="true">
+            <div class="absolute -left-16 -top-16 h-56 w-56 rounded-full bg-primary/10 blur-2xl"></div>
+            <div class="absolute bottom-8 right-[34%] hidden h-20 w-20 lg:block" style="background-image: radial-gradient(#93c5fd 1.5px, transparent 1.5px); background-size: 15px 15px;"></div>
+          </div>
+          <div class="relative lg:pr-[300px]">
+            <!-- Copy -->
+            <div>
+              <span class="inline-flex items-center gap-2 rounded-full bg-primary/10 px-3.5 py-1.5 text-sm font-semibold text-primary ring-1 ring-inset ring-primary/15">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12l4 4L19 6"/></svg>
+                Free HR workspace
+              </span>
+              <h2 id="cta-title" class="mt-5 max-w-xl text-3xl font-extrabold leading-tight text-heading sm:text-4xl lg:text-[2.75rem]">Start managing <span class="text-primary">employee records, letters, and payslips</span> in one place.</h2>
+              <p class="mt-4 max-w-lg text-lg leading-relaxed text-body">Set up your workspace, add your team, and keep everyday HR work organized without paying for modules you do not need yet.</p>
+              <ul class="mt-6 flex flex-wrap gap-2.5 text-sm font-semibold text-heading">
+                <li class="inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 ring-1 ring-inset ring-slate-200">
+                  <svg class="h-4 w-4 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v5c0 5-3.5 7.5-8 9-4.5-1.5-8-4-8-9V7z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4"/></svg>
+                  No credit card
+                </li>
+                <li class="inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 ring-1 ring-inset ring-slate-200">
+                  <svg class="h-4 w-4 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21v-1a5 5 0 0 1 5-5h4M17 14a4 4 0 0 1 4 4v3"/></svg>
+                  Free up to 20 employees
+                </li>
+                <li class="inline-flex items-center gap-2 rounded-lg bg-white px-3.5 py-2 ring-1 ring-inset ring-slate-200">
+                  <svg class="h-4 w-4 text-primary" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M21 7v6M21 7h-6"/></svg>
+                  Upgrade when you grow
+                </li>
+              </ul>
+              <div class="mt-7">
+                <a href="https://go.factohr.com/" class="btn-primary !px-7 !py-4 !text-lg">
+                  Get started free
+                  <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+            </div>
+            <!-- Phone mockup (floats out of the card in 3D) -->
+            <div class="hidden lg:absolute lg:-top-20 lg:right-1 lg:block lg:w-[256px]">
+              <div class="transform-gpu rounded-[2.4rem] border-[7px] border-slate-900 bg-slate-900 shadow-[0_35px_60px_-18px_rgba(15,23,42,0.45)] lg:[transform:perspective(1100px)_rotateY(-13deg)]" role="img" aria-label="Preview of the free HR workspace app showing an employee profile, payslip, and quick actions on a phone.">
+                <div class="overflow-hidden rounded-[1.9rem] bg-white">
+                  <div class="relative">
+                    <div class="absolute left-1/2 top-1.5 h-4 w-20 -translate-x-1/2 rounded-full bg-slate-900" aria-hidden="true"></div>
+                    <div class="flex items-center justify-between px-5 pt-2.5 text-[10px] font-bold text-slate-900">
+                      <span>9:41</span>
+                      <span class="flex items-center gap-1.5" aria-hidden="true">
+                        <svg class="h-2.5 w-3.5" viewBox="0 0 18 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5" width="3" height="7" rx="1"/><rect x="10" y="2" width="3" height="10" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1" opacity="0.3"/></svg>
+                        <svg class="h-2.5 w-3.5" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" d="M1.5 4.5a9 9 0 0 1 13 0M4 7a5 5 0 0 1 8 0"/><circle cx="8" cy="9.5" r="0.8" fill="currentColor"/></svg>
+                        <svg class="h-2.5 w-5" viewBox="0 0 26 12" fill="currentColor"><rect x="0.5" y="1" width="21" height="10" rx="2.5" fill="none" stroke="currentColor"/><rect x="2.5" y="3" width="15" height="6" rx="1"/><rect x="23" y="4" width="1.6" height="4" rx="0.8"/></svg>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="px-3.5 pb-4">
+                    <div class="flex items-center gap-2.5 pt-2.5">
+                      <span class="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-primary/15 text-xs font-extrabold text-primary">AM</span>
+                      <div class="flex-1 leading-tight">
+                        <p class="text-[9px] text-slate-400">Welcome back,</p>
+                        <p class="text-[13px] font-extrabold text-heading">Arjun Mehta</p>
+                        <p class="text-[9px] text-slate-400">HR Manager</p>
+                      </div>
+                      <svg class="h-4 w-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg>
+                    </div>
+                    <div class="mt-3 rounded-xl border border-slate-200 p-3">
+                      <div class="flex items-center justify-between">
+                        <p class="text-[11px] font-extrabold text-heading">Employee Profile</p>
+                        <span class="rounded-full bg-accent/10 px-2 py-0.5 text-[8px] font-bold text-accent-dark">Active</span>
+                      </div>
+                      <div class="mt-2 space-y-1.5 text-[9px]">
+                        <div class="flex items-center justify-between"><span class="text-slate-400">Employee ID</span><span class="font-bold text-heading">EMP10024</span></div>
+                        <div class="flex items-center justify-between"><span class="text-slate-400">Department</span><span class="font-bold text-heading">Human Resources</span></div>
+                        <div class="flex items-center justify-between"><span class="text-slate-400">Email</span><span class="font-bold text-heading">arjun.mehta@company.com</span></div>
+                      </div>
+                      <p class="mt-2.5 border-t border-slate-100 pt-2 text-center text-[10px] font-bold text-primary">View full profile</p>
+                    </div>
+                    <p class="mt-3 text-[9px] font-bold text-slate-400">This Month</p>
+                    <div class="mt-1.5 rounded-xl border border-slate-200 p-2.5">
+                      <div class="flex items-center gap-2">
+                        <span class="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-primary/10 text-primary"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z" stroke-linejoin="round"/><path d="M9 9h6M9 13h6M9 17h3" stroke-linecap="round"/></svg></span>
+                        <div class="flex-1 leading-tight">
+                          <p class="text-[11px] font-extrabold text-heading">Payslip</p>
+                          <p class="text-[8px] text-slate-400">July 2025</p>
+                        </div>
+                        <span class="rounded-full bg-accent/10 px-2 py-0.5 text-[8px] font-bold text-accent-dark">Paid</span>
+                      </div>
+                      <p class="mt-2 border-t border-slate-100 pt-2 text-center text-[10px] font-bold text-primary">View payslip</p>
+                    </div>
+                    <div class="mt-3 grid grid-cols-4 gap-1.5 text-center">
+                      <div class="rounded-lg bg-surface py-2"><span class="mx-auto grid h-6 w-6 place-items-center text-primary"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9h16M8 3v4M16 3v4" stroke-linecap="round"/></svg></span><span class="mt-0.5 block text-[7.5px] font-semibold text-slate-600">Attendance</span></div>
+                      <div class="rounded-lg bg-surface py-2"><span class="mx-auto grid h-6 w-6 place-items-center text-primary"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0zM3 21v-1a5 5 0 0 1 5-5h4M17 14a4 4 0 0 1 4 4v3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="mt-0.5 block text-[7.5px] font-semibold text-slate-600">Employees</span></div>
+                      <div class="rounded-lg bg-surface py-2"><span class="mx-auto grid h-6 w-6 place-items-center text-primary"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z" stroke-linejoin="round"/><path d="M9 10h6M9 14h6" stroke-linecap="round"/></svg></span><span class="mt-0.5 block text-[7.5px] font-semibold text-slate-600">Letters</span></div>
+                      <div class="rounded-lg bg-surface py-2"><span class="mx-auto grid h-6 w-6 place-items-center text-primary"><svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" stroke-linejoin="round"/></svg></span><span class="mt-0.5 block text-[7.5px] font-semibold text-slate-600">Documents</span></div>
+                    </div>
+                    <p class="mt-3 text-[9px] font-bold text-slate-400">Quick Actions</p>
+                    <div class="mt-1.5 flex items-center justify-between rounded-xl bg-primary px-3 py-2.5 text-white">
+                      <span class="flex items-center gap-1.5 text-[11px] font-bold"><svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M12 5v14M5 12h14"/></svg>Add Employee</span>
+                      <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ — "Frequently asked questions" (accordion)
+         ============================================================ -->
+    <section class="section-pad bg-surface" aria-labelledby="faq-title">
+      <div class="container-x">
+        <div class="reveal mx-auto max-w-3xl text-center">
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title" class="mt-4 text-3xl font-extrabold text-heading sm:text-4xl lg:text-[2.75rem]">Frequently asked questions</h2>
+        </div>
+
+        <div class="reveal mx-auto mt-12 max-w-3xl space-y-4">
+          <!-- Q1 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-1"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                Is Free HR Software by factoHR really free?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-1" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">Yes, and it stays free. Teams of up to 20 employees pay nothing, with no credit card and no trial period. You get full use of employee records, letter generation, and payslips at no cost.</p>
+            </div>
+          </div>
+          <!-- Q2 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-2"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                How many employees can I add for free?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-2" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">Up to 20, which covers most small teams comfortably. When you grow past that, you move to a paid factoHR plan and keep everything you've already built.</p>
+            </div>
+          </div>
+          <!-- Q3 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-3"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                Is my employee data secure?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-3" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">Yes. Your records sit on factoHR's infrastructure, the same secure platform 3,500 businesses already rely on. Access is controlled, and your data always belongs to you.</p>
+            </div>
+          </div>
+          <!-- Q4 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-4"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                What's the difference between this and factoHR?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-4" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">Free HR Software by factoHR is the free plan for small teams, focused on three things done well: employee data, letters, and payslips. factoHR is the complete platform, adding automated payroll, attendance, leave, compliance, performance, and more as your business scales.</p>
+            </div>
+          </div>
+          <!-- Q5 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-5"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                Can I generate payslips without signing up?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-5" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">Yes. The free Payslip Generator needs no login at all. Enter the details and download the PDF. Signing up simply lets you save your employee records and run payslips for the whole team at once.</p>
+            </div>
+          </div>
+          <!-- Q6 -->
+          <div x-data="{ open: false }" class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-soft">
+            <h3>
+              <button type="button" @click="open = !open" :aria-expanded="open.toString()" aria-controls="faq-6"
+                      class="flex w-full items-center justify-between gap-4 px-6 py-5 text-left text-lg font-semibold text-heading transition-colors hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/30">
+                What happens when I cross 20 employees?
+                <svg class="h-5 w-5 shrink-0 text-primary transition-transform duration-300" :class="open && 'rotate-180'" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 11.17l3.71-3.94a.75.75 0 1 1 1.08 1.04l-4.25 4.5a.75.75 0 0 1-1.08 0l-4.25-4.5a.75.75 0 0 1 .02-1.06z" clip-rule="evenodd"/></svg>
+              </button>
+            </h3>
+            <div id="faq-6" x-show="open" x-collapse x-cloak>
+              <p class="px-6 pb-6 leading-relaxed text-body">You upgrade to a paid factoHR plan, and everything you've added comes with you. There's no migration to manage. You unlock payroll, attendance, compliance, and the rest, exactly when your team needs them.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER  (Keka-style, multi-column)
+       Template-part candidate: footer.php
+       ============================================================ -->
+  <div data-related-links></div>
+
+  <footer id="contact" class="bg-[#07111F] text-slate-300" aria-labelledby="footer-heading">
+    <h2 id="footer-heading" class="sr-only">Site footer</h2>
+    <div class="container-x py-14 lg:py-16">
+      <div class="grid gap-10 lg:grid-cols-12 lg:gap-12">
+
+        <!-- Brand -->
+        <div class="lg:col-span-5">
+          <a href="#top" class="inline-flex w-fit items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-[#07111F]" aria-label="Free HR Software by factoHR home">
+            <svg class="h-11 w-11 shrink-0" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#3B82F6"/><circle cx="24" cy="14.5" r="4.4" fill="#fff"/><path d="M10.8 19.4C14.8 22.1 19.2 23.4 24 23.4S33.2 22.1 37.2 19.4C35.1 24.4 31.6 27 27.6 27.8L25.3 38.6C25 40 23 40 22.7 38.6L20.4 27.8C16.4 27 12.9 24.4 10.8 19.4Z" fill="#fff"/></svg>
+            <span class="flex flex-col leading-none">
+              <span class="text-2xl font-extrabold leading-none tracking-tight text-white">factoHR</span>
+              <span class="mt-1 text-[0.78rem] font-semibold leading-none text-slate-400">Free HR Software</span>
+            </span>
+          </a>
+          <p class="mt-5 max-w-md text-sm leading-7 text-slate-400">Free HR software for small teams in India. Manage employee data, generate letters, and run payslips for up to 20 employees.</p>
+          <a href="https://go.factohr.com/" class="mt-6 inline-flex items-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-[#07111F]">
+            Start Free
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <!-- Company links -->
+        <nav class="lg:col-span-2" aria-label="Company">
+          <h3 class="text-sm font-bold text-white">Company</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="/about-us/" class="inline-block py-1 text-slate-400 transition hover:text-white focus-visible:outline-none focus-visible:underline">About Us</a></li>
+            <li><a href="https://factohr.com/plans/" target="_blank" rel="noopener noreferrer" class="inline-block py-1 text-slate-400 transition hover:text-white focus-visible:outline-none focus-visible:underline">Pricing</a></li>
+            <li><a href="#contact" class="inline-block py-1 text-slate-400 transition hover:text-white focus-visible:outline-none focus-visible:underline">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Resources links -->
+        <nav class="lg:col-span-2" aria-label="Resources">
+          <h3 class="text-sm font-bold text-white">Resources</h3>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="/free-tools/" class="inline-block py-1 text-slate-400 transition hover:text-white focus-visible:outline-none focus-visible:underline">Free Tools</a></li>
+            <li><a href="/blog/" class="inline-block py-1 text-slate-400 transition hover:text-white focus-visible:outline-none focus-visible:underline">Blog</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact column (factoHR physical office address) -->
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-bold text-white">Contact</h3>
+          <address class="mt-4 space-y-3.5 text-sm leading-6 not-italic text-slate-400">
+            <p class="flex items-start gap-3">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span><span class="font-semibold text-slate-200">factoHR Registered Office</span><br />20-21, Pranav Complex, Kanaiya Chowk,<br />Raiya Road, Rajkot, Gujarat 360007, India</span>
+            </p>
+            <p class="flex items-center gap-3">
+              <svg class="h-5 w-5 shrink-0 text-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 0 1 2-2h2.3a1 1 0 0 1 1 .76l1 3.6a1 1 0 0 1-.5 1.13l-1.6.9a13 13 0 0 0 6 6l.9-1.6a1 1 0 0 1 1.13-.5l3.6 1a1 1 0 0 1 .76 1V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5z"/></svg>
+              <a href="tel:+917820003100" class="inline-block py-1 transition hover:text-white focus-visible:outline-none focus-visible:underline">+91 78200 03100</a>
+            </p>
+            <p class="flex items-center gap-3">
+              <svg class="h-5 w-5 shrink-0 text-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
+              <a href="mailto:sales@factohr.com" class="inline-block py-1 transition hover:text-white focus-visible:outline-none focus-visible:underline">sales@factohr.com</a>
+            </p>
+          </address>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
+        <p class="text-sm text-slate-500">&copy; <span id="year">2026</span> Free HR Software by factoHR. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       SCRIPTS — scroll reveal + animated counters (vanilla JS,
+       progressive enhancement, respects prefers-reduced-motion)
+       ============================================================ -->
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // Footer year
+      try { document.getElementById('year').textContent = new Date().getFullYear(); } catch (e) {}
+
+      // ---- Scroll reveal ----
+      var revealEls = document.querySelectorAll('.reveal');
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      } else {
+        var io = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { io.observe(el); });
+      }
+
+      // ---- Sequential three-step flow ----
+      var stepsFlow = document.querySelector('.steps-flow');
+      if (stepsFlow) {
+        if (reduceMotion || !('IntersectionObserver' in window)) {
+          stepsFlow.classList.add('in-view');
+        } else {
+          var sio = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) { entry.target.classList.add('in-view'); obs.unobserve(entry.target); }
+            });
+          }, { threshold: 0.3 });
+          sio.observe(stepsFlow);
+        }
+      }
+
+      // ---- Animated counters ----
+      function formatValue(value, decimals) {
+        if (decimals > 0) return value.toFixed(decimals);
+        return Math.round(value).toLocaleString('en-IN');
+      }
+      function runCounter(el) {
+        var target = parseFloat(el.getAttribute('data-count'));
+        var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        var suffix = el.getAttribute('data-suffix') || '';
+        if (isNaN(target)) return;
+        if (reduceMotion) { el.textContent = formatValue(target, decimals) + suffix; return; }
+        var duration = 1400, start = null;
+        function step(ts) {
+          if (!start) start = ts;
+          var p = Math.min((ts - start) / duration, 1);
+          var eased = 1 - Math.pow(1 - p, 3); // easeOutCubic
+          el.textContent = formatValue(target * eased, decimals) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+          else el.textContent = formatValue(target, decimals) + suffix;
+        }
+        requestAnimationFrame(step);
+      }
+      var counterBand = document.querySelector('[data-counters]');
+      if (counterBand) {
+        var counters = counterBand.querySelectorAll('[data-count]');
+        if (!('IntersectionObserver' in window)) {
+          counters.forEach(runCounter);
+        } else {
+          var cio = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                counters.forEach(runCounter);
+                obs.disconnect();
+              }
+            });
+          }, { threshold: 0.4 });
+          cio.observe(counterBand);
+        }
+      }
+    })();
+  </script>
+  <script>
+    /* Benefits coverflow carousel */
+    (function () {
+      var root = document.querySelector('[data-benefits]');
+      if (!root) return;
+      var slides = [].slice.call(root.querySelectorAll('[data-bslide]'));
+      var n = slides.length;
+      if (!n) return;
+      var dotsWrap = root.querySelector('[data-bdots]');
+      var prevBtn = root.querySelector('[data-bprev]');
+      var nextBtn = root.querySelector('[data-bnext]');
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var active = 0, timer = null, hovering = false;
+
+      if (dotsWrap) {
+        for (var i = 0; i < n; i++) {
+          var d = document.createElement('button');
+          d.type = 'button';
+          d.className = 'bdot';
+          d.setAttribute('aria-label', 'Show benefit ' + (i + 1));
+          (function (idx) { d.addEventListener('click', function () { go(idx); restart(); }); })(i);
+          dotsWrap.appendChild(d);
+        }
+      }
+      var dots = dotsWrap ? [].slice.call(dotsWrap.children) : [];
+
+      function layout() {
+        slides.forEach(function (s, i) {
+          var off = i - active;
+          if (off > n / 2) off -= n;
+          if (off < -n / 2) off += n;
+          var x, scale, op, z, pe;
+          if (off === 0) { x = 0; scale = 1; op = 1; z = 30; pe = 'auto'; }
+          else if (off === -1) { x = -64; scale = 0.62; op = 0.45; z = 10; pe = 'auto'; }
+          else if (off === 1) { x = 64; scale = 0.62; op = 0.45; z = 10; pe = 'auto'; }
+          else { x = off < 0 ? -110 : 110; scale = 0.4; op = 0; z = 0; pe = 'none'; }
+          s.style.transform = 'translateX(calc(-50% + ' + x + '%)) scale(' + scale + ')';
+          s.style.opacity = op;
+          s.style.zIndex = z;
+          s.style.pointerEvents = pe;
+          s.classList.toggle('is-active', off === 0);
+        });
+        dots.forEach(function (d, i) { d.classList.toggle('is-on', i === active); });
+      }
+      function go(i) { active = ((i % n) + n) % n; layout(); }
+      function next() { go(active + 1); }
+      function prev() { go(active - 1); }
+      function stop() { if (timer) { clearInterval(timer); timer = null; } }
+      function start() { if (reduce || hovering) return; stop(); timer = setInterval(next, 3800); }
+      function restart() { stop(); start(); }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { prev(); restart(); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { next(); restart(); });
+      slides.forEach(function (s, i) { s.addEventListener('click', function () { if (i !== active) { go(i); restart(); } }); });
+      root.addEventListener('mouseenter', function () { hovering = true; stop(); });
+      root.addEventListener('mouseleave', function () { hovering = false; start(); });
+      window.addEventListener('resize', layout);
+
+      layout();
+      start();
+    })();
+  </script>
+  <script>
+    /* Pinned scroll-stack: section stays fixed while boxes stack one over another */
+    (function () {
+      var wrap = document.querySelector('[data-step-scroll]');
+      if (!wrap) return;
+      var stage = wrap.querySelector('[data-step-stage]');
+      var cards = [].slice.call(wrap.querySelectorAll('[data-step-card]'));
+      var N = cards.length;
+      if (!N || !stage) return;
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) {
+        cards.forEach(function (c) { c.style.position = 'relative'; c.style.marginBottom = '1.5rem'; });
+        return;
+      }
+      var maxH = 0;
+      function measure() {
+        cards.forEach(function (c) { c.style.position = ''; c.style.height = ''; c.style.left = ''; c.style.right = ''; c.style.top = ''; });
+        stage.style.height = '';
+        maxH = 0;
+        cards.forEach(function (c) { if (c.offsetHeight > maxH) maxH = c.offsetHeight; });
+        stage.style.height = maxH + 'px';
+        cards.forEach(function (c) { c.style.position = 'absolute'; c.style.left = '0'; c.style.right = '0'; c.style.top = '0'; c.style.height = maxH + 'px'; });
+        wrap.style.height = (100 + (N - 1) * 80) + 'vh';
+      }
+      function onScroll() {
+        var rect = wrap.getBoundingClientRect();
+        var total = wrap.offsetHeight - window.innerHeight;
+        var scrolled = Math.min(Math.max(-rect.top, 0), total);
+        var p = total > 0 ? scrolled / total : 0;
+        var seg = N - 1;
+        cards.forEach(function (c, i) {
+          c.style.zIndex = i + 1;
+          if (i === 0) { c.style.transform = 'translateY(0)'; return; }
+          var t = Math.min(Math.max(p * seg - (i - 1), 0), 1);
+          c.style.transform = 'translateY(' + ((1 - t) * 100) + '%)';
+        });
+      }
+      measure();
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+      var rt;
+      window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { measure(); onScroll(); }, 150); });
+    })();
+  </script>
+  <script src="/assets/related-links.js?v=1" defer></script>
+</body>
+</html>
